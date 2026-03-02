@@ -1,0 +1,99 @@
+{
+  "id": "sub-03-why-mentors-help",
+  "section_id": "section-02-breakthrough",
+  "title": "Why Powerful People Help: Value Before Visibility",
+  "title_en": "Why Powerful People Help: Value Before Visibility",
+  "title_zh": "贵人为什么要帮你？",
+  "audience_angle": "US mentors respond to signal quality and execution energy, not generic admiration.",
+  "summary_en": "Why Powerful People Help: Value Before Visibility explains the section's core strategic move: Mentorship is earned through contribution clarity, reliability, and low-friction collaboration. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《贵人为什么要帮你？》强调的核心是：Mentorship is earned through contribution clarity, reliability, and low-friction collaboration. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-03-why-mentors-help: Mentorship is earned through contribution clarity, reliability, and low-friction collaboration.",
+    "US interpretation: US mentors respond to signal quality and execution energy, not generic admiration.",
+    "Parallel lens A: Reciprocity norm",
+    "Parallel lens B: Never Eat Alone",
+    "Execution focus: convert Why Powerful People Help: Value Before Visibility into one weekly bounded experiment.",
+    "Risk guardrail: Can sound transactional"
+  ],
+  "claims": [
+    "Why Powerful People Help: Value Before Visibility reframes the challenge as a systems problem: Mentorship is earned through contribution clarity, reliability, and low-friction collaboration.",
+    "This subsection's US-market relevance is explicit: US mentors respond to signal quality and execution energy, not generic admiration.",
+    "Reciprocity norm provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "Why Powerful People Help: Value Before Visibility reframes the challenge as a systems problem: Mentorship is earned through contribution clarity, reliability, and low-friction collaboration.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US mentors respond to signal quality and execution energy, not generic admiration.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Reciprocity norm provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Reciprocity norm",
+      "concept": "Reciprocity norm",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Mentorship is earned through contribution clarity, reliability, and low-friction collaboration."
+    },
+    {
+      "source": "Never Eat Alone",
+      "concept": "Never Eat Alone",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Mentorship is earned through contribution clarity, reliability, and low-friction collaboration."
+    },
+    {
+      "source": "Sponsor vs mentor distinction",
+      "concept": "Sponsor vs mentor distinction",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Mentorship is earned through contribution clarity, reliability, and low-friction collaboration."
+    }
+  ],
+  "tags": [
+    "breakthrough",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-03-why-mentors-help"
+  ],
+  "risk_notes": [
+    "Can sound transactional",
+    "Needs ethics of mutual benefit"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-02-breakthrough/sub-03-why-mentors-help"
+}

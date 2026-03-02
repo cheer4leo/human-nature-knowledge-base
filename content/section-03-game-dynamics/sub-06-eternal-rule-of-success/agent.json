@@ -1,0 +1,99 @@
+{
+  "id": "sub-06-eternal-rule-of-success",
+  "section_id": "section-03-game-dynamics",
+  "title": "The Rule That Never Changed: Read Reality, Then Align",
+  "title_en": "The Rule That Never Changed: Read Reality, Then Align",
+  "title_zh": "成事的法则只有一条，几千年从未变过",
+  "audience_angle": "US teams fail when strategy decks ignore on-the-ground behavior and incentives.",
+  "summary_en": "The Rule That Never Changed: Read Reality, Then Align explains the section's core strategic move: Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《成事的法则只有一条，几千年从未变过》强调的核心是：Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-06-eternal-rule-of-success: Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions.",
+    "US interpretation: US teams fail when strategy decks ignore on-the-ground behavior and incentives.",
+    "Parallel lens A: OODA loop",
+    "Parallel lens B: Pragmatism tradition",
+    "Execution focus: convert The Rule That Never Changed: Read Reality, Then Align into one weekly bounded experiment.",
+    "Risk guardrail: Could seem simplistic"
+  ],
+  "claims": [
+    "The Rule That Never Changed: Read Reality, Then Align reframes the challenge as a systems problem: Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions.",
+    "This subsection's US-market relevance is explicit: US teams fail when strategy decks ignore on-the-ground behavior and incentives.",
+    "OODA loop provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "The Rule That Never Changed: Read Reality, Then Align reframes the challenge as a systems problem: Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US teams fail when strategy decks ignore on-the-ground behavior and incentives.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "OODA loop provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "OODA loop",
+      "concept": "OODA loop",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions."
+    },
+    {
+      "source": "Pragmatism tradition",
+      "concept": "Pragmatism tradition",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions."
+    },
+    {
+      "source": "Adaptive strategy",
+      "concept": "Adaptive strategy",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions."
+    }
+  ],
+  "tags": [
+    "game-dynamics",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-06-eternal-rule-of-success"
+  ],
+  "risk_notes": [
+    "Could seem simplistic",
+    "Needs examples across domains"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-03-game-dynamics/sub-06-eternal-rule-of-success"
+}

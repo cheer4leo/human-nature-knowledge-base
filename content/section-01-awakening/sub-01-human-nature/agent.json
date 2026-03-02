@@ -1,0 +1,108 @@
+{
+  "id": "sub-01-human-nature",
+  "section_id": "section-01-awakening",
+  "title": "Human Nature Decoded: Eight Characters That Explain Every Decision",
+  "title_en": "Human Nature Decoded: Eight Characters That Explain Every Decision",
+  "title_zh": "人性的本质：因缺有需，趋利避害",
+  "audience_angle": "Professionals and entrepreneurs routinely misread colleagues, partners, and markets because they evaluate intentions instead of mapping incentive structures. This article provides the diagnostic framework.",
+  "summary_en": "All human behavior runs on a single formula from classical Chinese strategic thinking: 因缺有需，趋利避害 — we chase what we lack and dodge what can hurt us. This article translates that into an actionable incentive-mapping framework for Western professionals, covering why neediness repels resources, why betrayal follows a cost-benefit ratio rather than character flaws, and how to audit structural vulnerabilities in key relationships. Includes a three-layer diagnostic (incentive, boundary, leverage) and a pattern-recognition discipline for building trust that outlasts sentiment.",
+  "summary_zh": "人的一切行为都运行在同一个公式上：因缺有需，趋利避害——追逐所缺、规避所惧。本文将其转化为可在职场、商业与关系中直接操作的激励诊断框架，涵盖匮乏感为何排斥资源、背叛为何遵循成本收益比而非人品问题、以及如何审计关键关系中的结构性弱点。",
+  "key_points": [
+    "All human behavior runs on a single formula: pursue what you lack (因缺有需), avoid what threatens you (趋利避害). Character is downstream of incentive structure.",
+    "Neediness repels opportunity. Money flows toward those who signal stability, not desperation. Love follows the same logic — the less you appear to need something, the more likely you are to attract it.",
+    "Betrayal is not a character flaw — it is a cost-benefit calculation. People mistreat you when the reward exceeds the consequence. Raise the cost structure, and the behavior changes without the person changing.",
+    "The three-step identity formula (pretend → act as if → become) is not dishonesty — it is strategic signaling in a world where perception governs access before competence gets a chance to speak.",
+    "Trust built on structure outlasts trust built on sentiment. Audit relationships by mapping what each party gains from cooperation and what they lose from defection.",
+    "Pattern recognition over three cycles is more reliable than single-event judgment. Watch what people do when stakes are low. Watch what they sacrifice when stakes are high."
+  ],
+  "claims": [
+    "Human behavior is fundamentally predictable when analyzed through incentive structures rather than moral categories: people move toward unmet needs and away from perceived threats with high consistency across cultures.",
+    "Resources (financial, social, emotional) flow toward signals of stability and abundance, not toward signals of need — creating a paradox where those who most need resources are structurally least likely to attract them.",
+    "Interpersonal harm follows a cost-benefit ratio: the frequency of exploitation in a relationship is inversely proportional to the cost the exploiter faces for that behavior.",
+    "In professional environments, the gap between effort and reward is more often explained by incentive-structure literacy than by talent, work ethic, or sincerity."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "Human behavior is fundamentally predictable when analyzed through incentive structures rather than moral categories.",
+      "confidence": 0.85,
+      "rationale": "Strongly supported by behavioral economics (Kahneman), game theory (Nash), and organizational behavior research. The specific framing of 因缺有需，趋利避害 is a classical Chinese strategic synthesis, but the underlying mechanism is well-established across disciplines."
+    },
+    {
+      "claim": "Resources flow toward signals of stability and abundance, not toward signals of need.",
+      "confidence": 0.80,
+      "rationale": "Consistent with signaling theory in economics, social proof mechanisms in psychology, and observed patterns in venture capital and relationship formation. Some exceptions exist in altruistic and kin-selection contexts."
+    },
+    {
+      "claim": "Interpersonal harm follows a cost-benefit ratio inversely proportional to the cost the exploiter faces.",
+      "confidence": 0.82,
+      "rationale": "Supported by deterrence theory, social exchange theory, and criminology research on rational choice. Marx's analysis of profit thresholds and risk tolerance in Capital provides independent historical evidence."
+    },
+    {
+      "claim": "In US professional environments, the gap between effort and reward is more often explained by incentive-structure literacy than by talent or work ethic.",
+      "confidence": 0.72,
+      "rationale": "Directionally supported by organizational behavior research on political skill and career success, though individual variance is significant. Strongest in large organizations with opaque promotion processes."
+    }
+  ],
+  "actions": [
+    "Identify one repeating negative pattern in your professional or personal life. Write down the specific situation, the people involved, and the outcome that keeps recurring.",
+    "Build an incentive ledger for each player: what do they gain from the status quo? What would they lose if things changed? Include yourself — what are you gaining from not changing?",
+    "Locate the structural vulnerability: where is the cost of mistreating you too low, or the reward for cooperating with you too weak?",
+    "Design a paired intervention: raise one cost (set a hard boundary) and increase one reward (signal value or generosity). Both moves together shift the equilibrium faster than either alone.",
+    "Run three full cycles of the pattern before evaluating. Track behavior, not promises. Codify one rule from the results into your personal operating playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Daniel Kahneman & Amos Tversky",
+      "concept": "Prospect Theory and Loss Aversion",
+      "why_it_maps": "趋利避害 is the behavioral twin of loss aversion: people feel losses 2.5x more intensely than equivalent gains. This explains why raising the cost of betrayal is more effective than increasing the reward for loyalty — the asymmetry in human pain processing does the enforcement work."
+    },
+    {
+      "source": "Charlie Munger",
+      "concept": "Psychology of Human Misjudgment — Incentive Super-Response Tendency",
+      "why_it_maps": "Munger calls incentives 'the most powerful force in human behavior' and advises to 'never think about anything else when you should be thinking about incentives.' This is functionally identical to the 因缺有需 premise, arrived at independently from a Western investment and business lens."
+    },
+    {
+      "source": "Steven Levitt & Stephen Dubner",
+      "concept": "Freakonomics — Incentive-Based Analysis of Hidden Behavior",
+      "why_it_maps": "The Freakonomics method of revealing hidden incentives behind seemingly irrational behavior (cheating teachers, corrupt sumo wrestlers, conflicted real estate agents) demonstrates the same core claim: self-interest is always present; the only interesting question is which incentive dominated."
+    },
+    {
+      "source": "Robert Cialdini",
+      "concept": "Influence: The Six Principles of Persuasion",
+      "why_it_maps": "Cialdini's six levers (reciprocity, commitment, social proof, authority, liking, scarcity) are all mechanisms through which people pursue what they lack and avoid what threatens them. The eight-character formula is the engine; Cialdini's principles are the transmission system."
+    }
+  ],
+  "tags": [
+    "awakening",
+    "human-nature",
+    "incentive-structures",
+    "loss-aversion",
+    "behavioral-economics",
+    "trust-architecture",
+    "boundary-setting",
+    "strategic-signaling",
+    "relationship-dynamics",
+    "decision-making"
+  ],
+  "risk_notes": [
+    "Can sound cynical or Machiavellian if presented without the compassion-clarity balance explicitly called for in the framework.",
+    "May overgeneralize in contexts where altruism, kin-selection, or cultural duty genuinely override self-interest.",
+    "The 'fake it till you make it' framing (pretend → become) needs careful handling to avoid endorsing dishonesty."
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T04:00:00+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft_1",
+  "canonical_url": "https://brand.example.com/sections/section-01-awakening/sub-01-human-nature"
+}

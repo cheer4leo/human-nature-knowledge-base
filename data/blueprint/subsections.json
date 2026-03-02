@@ -1,7 +1,7 @@
 [
   {
     "id": "sub-01-human-nature",
-    "section_id": "section-01-kaiwu",
+    "section_id": "section-01-awakening",
     "title_zh": "人性的本质：因缺有需，趋利避害",
     "title_en": "Human Nature Decoded: Need, Incentive, and Avoidance",
     "core_insight": "People do not act from abstract morality first; they move toward unmet needs and away from perceived risk.",
@@ -18,7 +18,7 @@
   },
   {
     "id": "sub-02-why-you-get-hurt",
-    "section_id": "section-01-kaiwu",
+    "section_id": "section-01-awakening",
     "title_zh": "为什么受伤的总是你？",
     "title_en": "Why You Keep Getting Hurt: The Cost-Benefit Reality",
     "core_insight": "Repeated interpersonal harm usually signals weak boundaries and a predictable reward for the other side.",
@@ -35,7 +35,7 @@
   },
   {
     "id": "sub-03-pain-awakens",
-    "section_id": "section-01-kaiwu",
+    "section_id": "section-01-awakening",
     "title_zh": "人是叫不醒的，只能痛醒",
     "title_en": "People Rarely Wake Up by Advice; They Wake Up by Pain",
     "core_insight": "Deep change often happens only after consequences make old stories too expensive to keep.",
@@ -52,7 +52,7 @@
   },
   {
     "id": "sub-04-what-is-love",
-    "section_id": "section-01-kaiwu",
+    "section_id": "section-01-awakening",
     "title_zh": "到底什么是爱？",
     "title_en": "What Love Actually Is: Commitment, Structure, and Growth",
     "core_insight": "Sustainable love is not pure emotion; it is repeated commitment under clear boundaries and mutual growth.",
@@ -69,7 +69,7 @@
   },
   {
     "id": "sub-05-social-identity-relationships",
-    "section_id": "section-01-kaiwu",
+    "section_id": "section-01-awakening",
     "title_zh": "关系的本质，取决于双方的社会身份",
     "title_en": "Relationships Follow Identity and Status Signals",
     "core_insight": "How people treat you is strongly mediated by perceived role, status, and leverage.",
@@ -86,7 +86,7 @@
   },
   {
     "id": "sub-06-high-dimensional-intimacy",
-    "section_id": "section-01-kaiwu",
+    "section_id": "section-01-awakening",
     "title_zh": "这才是高维度的亲密关系",
     "title_en": "High-Level Intimacy: Mutual Ascent, Not Mutual Drain",
     "core_insight": "High-quality intimacy compounds when both people improve capacity and reduce hidden resentment.",
@@ -103,7 +103,7 @@
   },
   {
     "id": "sub-07-how-people-become-clear",
-    "section_id": "section-01-kaiwu",
+    "section_id": "section-01-awakening",
     "title_zh": "人是怎么活明白的",
     "title_en": "How People Become Clear: Experience, Reflection, Integration",
     "core_insight": "Clarity comes from iterative reflection on reality, not from collecting motivational slogans.",
@@ -120,7 +120,7 @@
   },
   {
     "id": "sub-08-stable-poverty",
-    "section_id": "section-01-kaiwu",
+    "section_id": "section-01-awakening",
     "title_zh": "你为什么穷得很稳定？",
     "title_en": "Why Poverty Can Become Stable: Pattern, Not Fate",
     "core_insight": "Stable financial struggle often comes from repeated identity-level decisions, not one bad year.",
@@ -137,7 +137,7 @@
   },
   {
     "id": "sub-09-low-point-destiny",
-    "section_id": "section-01-kaiwu",
+    "section_id": "section-01-awakening",
     "title_zh": "低谷期是用来改命的",
     "title_en": "Rock Bottom as Leverage: Rebuild on Hard Truth",
     "core_insight": "A low point can become strategic leverage because old identity defenses are temporarily weakened.",
@@ -154,7 +154,7 @@
   },
   {
     "id": "sub-01-control-your-mouth",
-    "section_id": "section-02-poju",
+    "section_id": "section-02-breakthrough",
     "title_zh": "成年人的第一课：管住嘴",
     "title_en": "Adult Rule One: Control Your Mouth, Protect Your Trajectory",
     "core_insight": "Speech discipline protects optionality; careless words create permanent strategic costs.",
@@ -171,7 +171,7 @@
   },
   {
     "id": "sub-02-change-fate-break-circle",
-    "section_id": "section-02-poju",
+    "section_id": "section-02-breakthrough",
     "title_zh": "一个人想改命，从破圈开始",
     "title_en": "If You Want a New Life, Build a New Circle",
     "core_insight": "Your environment sets your default standards; circle change is identity change in practice.",
@@ -188,7 +188,7 @@
   },
   {
     "id": "sub-03-why-mentors-help",
-    "section_id": "section-02-poju",
+    "section_id": "section-02-breakthrough",
     "title_zh": "贵人为什么要帮你？",
     "title_en": "Why Powerful People Help: Value Before Visibility",
     "core_insight": "Mentorship is earned through contribution clarity, reliability, and low-friction collaboration.",
@@ -205,7 +205,7 @@
   },
   {
     "id": "sub-04-how-strong-are-forged",
-    "section_id": "section-02-poju",
+    "section_id": "section-02-breakthrough",
     "title_zh": "强者是如何炼成的？",
     "title_en": "How the Strong Are Forged: Constraint Training",
     "core_insight": "Strength is built through repeated exposure to controlled difficulty and honest self-audit.",
@@ -222,7 +222,7 @@
   },
   {
     "id": "sub-05-why-you-deserve-money",
-    "section_id": "section-02-poju",
+    "section_id": "section-02-breakthrough",
     "title_zh": "你凭什么赚到钱？",
     "title_en": "Why You Deserve to Earn: Value, Leverage, and Trust",
     "core_insight": "Income tracks delivered value multiplied by leverage and market trust, not effort hours alone.",
@@ -239,7 +239,7 @@
   },
   {
     "id": "sub-06-operate-yourself-as-asset",
-    "section_id": "section-02-poju",
+    "section_id": "section-02-breakthrough",
     "title_zh": "真正聪明的人，都把自己当成资产经营",
     "title_en": "Operate Yourself Like an Asset Portfolio",
     "core_insight": "Treating yourself as an asset forces deliberate allocation of attention, skills, and reputation.",
@@ -256,7 +256,7 @@
   },
   {
     "id": "sub-07-nine-gates-comeback",
-    "section_id": "section-02-poju",
+    "section_id": "section-02-breakthrough",
     "title_zh": "想逆风翻盘，必须破这九道关",
     "title_en": "Nine Gates of a Real Comeback",
     "core_insight": "Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems.",
@@ -273,7 +273,7 @@
   },
   {
     "id": "sub-08-accept-not-endure",
-    "section_id": "section-02-poju",
+    "section_id": "section-02-breakthrough",
     "title_zh": "强者不忍受，只接受",
     "title_en": "The Strong Do Not Endure Blindly; They Accept and Reposition",
     "core_insight": "Acceptance ends emotional resistance and frees cognitive bandwidth for strategic action.",
@@ -290,7 +290,7 @@
   },
   {
     "id": "sub-09-high-cognition-ruthless",
-    "section_id": "section-02-poju",
+    "section_id": "section-02-breakthrough",
     "title_zh": "认知越高的人，越无情",
     "title_en": "Higher Cognition Looks Ruthless Because It Is Boundary-Clear",
     "core_insight": "Clarity at higher levels often appears cold because it prioritizes long-term truth over short-term comfort.",
@@ -307,7 +307,7 @@
   },
   {
     "id": "sub-01-smart-vs-honest",
-    "section_id": "section-03-boyi",
+    "section_id": "section-03-game-dynamics",
     "title_zh": "聪明人吃老实人，老天爷吃聪明人",
     "title_en": "When Cleverness Exploits, Reality Eventually Collects",
     "core_insight": "Short-term exploitation can win locally, but overreach compounds reputational and systemic backlash.",
@@ -324,7 +324,7 @@
   },
   {
     "id": "sub-02-weak-show-strong",
-    "section_id": "section-03-boyi",
+    "section_id": "section-03-game-dynamics",
     "title_zh": "这个世界，弱者总在逞强，而强者都在示弱",
     "title_en": "The Weak Perform Strength; the Strong Signal Control",
     "core_insight": "True strength does not need constant display because it is backed by reserve capacity.",
@@ -341,7 +341,7 @@
   },
   {
     "id": "sub-03-balance-as-mastery",
-    "section_id": "section-03-boyi",
+    "section_id": "section-03-game-dynamics",
     "title_zh": "做事的最高境界：平衡",
     "title_en": "Mastery Is Dynamic Balance, Not Maximal Force",
     "core_insight": "Sustained wins come from balancing speed and quality, ambition and restraint, offense and defense.",
@@ -358,7 +358,7 @@
   },
   {
     "id": "sub-04-reverse-operations",
-    "section_id": "section-03-boyi",
+    "section_id": "section-03-game-dynamics",
     "title_zh": "顶级玩家，都在反向操作",
     "title_en": "Elite Operators Think in Reverse",
     "core_insight": "Inversion exposes hidden failure paths and creates unconventional edges.",
@@ -375,7 +375,7 @@
   },
   {
     "id": "sub-05-value-loop-relationships",
-    "section_id": "section-03-boyi",
+    "section_id": "section-03-game-dynamics",
     "title_zh": "一段关系是否牢固，取决于价值能否闭环",
     "title_en": "Relationships Last Only When Value Loops Close",
     "core_insight": "Durable relationships require clear give-and-receive loops that adapt over time.",
@@ -392,7 +392,7 @@
   },
   {
     "id": "sub-06-eternal-rule-of-success",
-    "section_id": "section-03-boyi",
+    "section_id": "section-03-game-dynamics",
     "title_zh": "成事的法则只有一条，几千年从未变过",
     "title_en": "The Rule That Never Changed: Read Reality, Then Align",
     "core_insight": "Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions.",
@@ -409,7 +409,7 @@
   },
   {
     "id": "sub-07-master-controller",
-    "section_id": "section-03-boyi",
+    "section_id": "section-03-game-dynamics",
     "title_zh": "顶级控局者：雷霆雨露，皆是天恩",
     "title_en": "Top Controllers Balance Force and Grace",
     "core_insight": "Authority is strongest when consequences are predictable and rewards are meaningful.",
@@ -426,7 +426,7 @@
   },
   {
     "id": "sub-08-be-the-house",
-    "section_id": "section-03-boyi",
+    "section_id": "section-03-game-dynamics",
     "title_zh": "金钱世界的永恒游戏规则——坐庄",
     "title_en": "In Money Games, the House Position Wins",
     "core_insight": "Owning the rules, platform, or distribution layer generally beats participating at the edge.",
@@ -443,7 +443,7 @@
   },
   {
     "id": "sub-01-ruthless-comeback",
-    "section_id": "section-04-fanshen",
+    "section_id": "section-04-comeback",
     "title_zh": "那些杀出来的人，都是狠角色",
     "title_en": "Real Comebacks Require Ruthless Self-Honesty",
     "core_insight": "Ruthlessness in growth means strict standards on self, not cruelty toward others.",
@@ -460,7 +460,7 @@
   },
   {
     "id": "sub-02-boldness-over-readiness",
-    "section_id": "section-04-fanshen",
+    "section_id": "section-04-comeback",
     "title_zh": "机会不是留给有准备的人，而是留给有胆量的人",
     "title_en": "Opportunity Favors the Bold Who Execute Under Uncertainty",
     "core_insight": "Readiness matters, but action under uncertainty is the real separator in opportunity capture.",
@@ -477,7 +477,7 @@
   },
   {
     "id": "sub-03-act-as-if",
-    "section_id": "section-04-fanshen",
+    "section_id": "section-04-comeback",
     "title_zh": "装是一个人翻身最快的捷径",
     "title_en": "Act-As-If: Identity Prototyping for Fast Mobility",
     "core_insight": "Strategic self-presentation can accelerate real capability when paired with execution.",
@@ -494,7 +494,7 @@
   },
   {
     "id": "sub-04-learning-ability-gap",
-    "section_id": "section-04-fanshen",
+    "section_id": "section-04-comeback",
     "title_zh": "人与人最大的差距：学习力",
     "title_en": "The Largest Gap Is Learning Velocity",
     "core_insight": "The fastest adaptive learners compound advantage even with average starting talent.",
@@ -511,7 +511,7 @@
   },
   {
     "id": "sub-05-know-and-do",
-    "section_id": "section-04-fanshen",
+    "section_id": "section-04-comeback",
     "title_zh": "知道，并做到，才能得到",
     "title_en": "Knowing Is Not Getting: Execution Closes the Gap",
     "core_insight": "Knowledge without behavior change is cognitive decoration, not transformation.",
@@ -528,7 +528,7 @@
   },
   {
     "id": "sub-06-imitation-to-strength",
-    "section_id": "section-04-fanshen",
+    "section_id": "section-04-comeback",
     "title_zh": "模仿，是变强最有效的方式",
     "title_en": "Imitation Is the Fastest Path to Competence",
     "core_insight": "Structured imitation reduces randomness and accelerates baseline skill acquisition.",
@@ -545,7 +545,7 @@
   },
   {
     "id": "sub-07-outlaw-energy",
-    "section_id": "section-04-fanshen",
+    "section_id": "section-04-comeback",
     "title_zh": "成大事者，必须带点匪气",
     "title_en": "Big Outcomes Need Controlled Outlaw Energy",
     "core_insight": "Rule-challenging energy is useful when guided by principles and strategic timing.",
@@ -562,7 +562,7 @@
   },
   {
     "id": "sub-08-stamina-over-talent",
-    "section_id": "section-04-fanshen",
+    "section_id": "section-04-comeback",
     "title_zh": "体力，比能力更重要",
     "title_en": "Stamina Often Beats Talent in the Long Run",
     "core_insight": "Sustained energy quality determines execution depth more than occasional brilliance.",
@@ -579,7 +579,7 @@
   },
   {
     "id": "sub-09-loneliness-of-strong",
-    "section_id": "section-04-fanshen",
+    "section_id": "section-04-comeback",
     "title_zh": "孤独，是强者的宿命",
     "title_en": "Loneliness Is a Byproduct of Uncommon Standards",
     "core_insight": "Raising standards can temporarily reduce belonging until a new peer set is built.",
@@ -596,7 +596,7 @@
   },
   {
     "id": "sub-01-two-core-abilities",
-    "section_id": "section-05-zhisheng",
+    "section_id": "section-05-victory",
     "title_zh": "顶级聪明人，必须具备两种能力",
     "title_en": "Top Minds Combine Insight and Execution",
     "core_insight": "Seeing clearly and acting decisively must coexist; either one alone is insufficient.",
@@ -613,7 +613,7 @@
   },
   {
     "id": "sub-02-self-interest-form",
-    "section_id": "section-05-zhisheng",
+    "section_id": "section-05-victory",
     "title_zh": "极致的自私，总以无私的形式出现",
     "title_en": "Advanced Self-Interest Often Wears a Generous Face",
     "core_insight": "The most durable self-interest aligns personal upside with value delivered to others.",
@@ -630,7 +630,7 @@
   },
   {
     "id": "sub-03-where-wealth-comes-from",
-    "section_id": "section-05-zhisheng",
+    "section_id": "section-05-victory",
     "title_zh": "财富从哪里来？",
     "title_en": "Where Wealth Actually Comes From",
     "core_insight": "Wealth is built by creating scalable value, owning upside, and protecting downside over time.",
@@ -647,7 +647,7 @@
   },
   {
     "id": "sub-04-plan-moment-vs-lifetime",
-    "section_id": "section-05-zhisheng",
+    "section_id": "section-05-victory",
     "title_zh": "谋事者谋一时，谋局者谋一世",
     "title_en": "Task Thinkers Win Moments; Game Thinkers Win Decades",
     "core_insight": "Long-horizon strategy reframes short-term setbacks as position-building events.",
@@ -664,7 +664,7 @@
   },
   {
     "id": "sub-05-winners-design-games",
-    "section_id": "section-05-zhisheng",
+    "section_id": "section-05-victory",
     "title_zh": "这个世界的赢家，不做事，只做局",
     "title_en": "Winners Do Not Just Work in Systems; They Design Systems",
     "core_insight": "The highest leverage comes from designing recurring systems that produce outcomes repeatedly.",
@@ -681,7 +681,7 @@
   },
   {
     "id": "sub-06-head-down-eyes-up",
-    "section_id": "section-05-zhisheng",
+    "section_id": "section-05-victory",
     "title_zh": "要低头行路，更要抬头看天",
     "title_en": "Execution Requires Both Head-Down Work and Head-Up Vision",
     "core_insight": "Operational focus and strategic scanning must alternate intentionally.",
@@ -698,7 +698,7 @@
   },
   {
     "id": "sub-07-be-decisive",
-    "section_id": "section-05-zhisheng",
+    "section_id": "section-05-victory",
     "title_zh": "关键时刻需放胆，当断则断",
     "title_en": "At Inflection Points, Decisive Action Wins",
     "core_insight": "Decision latency at key moments often destroys value faster than imperfect action.",
@@ -715,7 +715,7 @@
   },
   {
     "id": "sub-08-be-good-person-first",
-    "section_id": "section-05-zhisheng",
+    "section_id": "section-05-victory",
     "title_zh": "把人做好，事自然就成了",
     "title_en": "Get the Person Right, Then the Work Scales",
     "core_insight": "Character reliability reduces coordination friction and increases trust bandwidth.",
@@ -732,7 +732,7 @@
   },
   {
     "id": "sub-09-inner-outer-unity",
-    "section_id": "section-05-zhisheng",
+    "section_id": "section-05-victory",
     "title_zh": "人生的终极智慧，藏在内与外的关系里",
     "title_en": "Ultimate Wisdom Is Inner-Outer Alignment",
     "core_insight": "Sustainable achievement requires alignment between internal principles and external execution.",

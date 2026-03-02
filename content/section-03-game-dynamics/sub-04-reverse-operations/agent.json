@@ -1,0 +1,99 @@
+{
+  "id": "sub-04-reverse-operations",
+  "section_id": "section-03-game-dynamics",
+  "title": "Elite Operators Think in Reverse",
+  "title_en": "Elite Operators Think in Reverse",
+  "title_zh": "顶级玩家，都在反向操作",
+  "audience_angle": "US markets punish consensus trades; reverse reasoning protects against herd behavior.",
+  "summary_en": "Elite Operators Think in Reverse explains the section's core strategic move: Inversion exposes hidden failure paths and creates unconventional edges. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《顶级玩家，都在反向操作》强调的核心是：Inversion exposes hidden failure paths and creates unconventional edges. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-04-reverse-operations: Inversion exposes hidden failure paths and creates unconventional edges.",
+    "US interpretation: US markets punish consensus trades; reverse reasoning protects against herd behavior.",
+    "Parallel lens A: Charlie Munger inversion",
+    "Parallel lens B: Second-order thinking",
+    "Execution focus: convert Elite Operators Think in Reverse into one weekly bounded experiment.",
+    "Risk guardrail: Contrarianism can become ego trap"
+  ],
+  "claims": [
+    "Elite Operators Think in Reverse reframes the challenge as a systems problem: Inversion exposes hidden failure paths and creates unconventional edges.",
+    "This subsection's US-market relevance is explicit: US markets punish consensus trades; reverse reasoning protects against herd behavior.",
+    "Charlie Munger inversion provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "Elite Operators Think in Reverse reframes the challenge as a systems problem: Inversion exposes hidden failure paths and creates unconventional edges.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US markets punish consensus trades; reverse reasoning protects against herd behavior.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Charlie Munger inversion provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Charlie Munger inversion",
+      "concept": "Charlie Munger inversion",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Inversion exposes hidden failure paths and creates unconventional edges."
+    },
+    {
+      "source": "Second-order thinking",
+      "concept": "Second-order thinking",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Inversion exposes hidden failure paths and creates unconventional edges."
+    },
+    {
+      "source": "Contrarian investing",
+      "concept": "Contrarian investing",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Inversion exposes hidden failure paths and creates unconventional edges."
+    }
+  ],
+  "tags": [
+    "game-dynamics",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-04-reverse-operations"
+  ],
+  "risk_notes": [
+    "Contrarianism can become ego trap",
+    "Needs evidence threshold"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-03-game-dynamics/sub-04-reverse-operations"
+}

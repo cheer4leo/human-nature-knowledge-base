@@ -1,0 +1,99 @@
+{
+  "id": "sub-04-learning-ability-gap",
+  "section_id": "section-04-comeback",
+  "title": "The Largest Gap Is Learning Velocity",
+  "title_en": "The Largest Gap Is Learning Velocity",
+  "title_zh": "人与人最大的差距：学习力",
+  "audience_angle": "US labor markets reprice skills quickly; learning speed is economic protection.",
+  "summary_en": "The Largest Gap Is Learning Velocity explains the section's core strategic move: The fastest adaptive learners compound advantage even with average starting talent. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《人与人最大的差距：学习力》强调的核心是：The fastest adaptive learners compound advantage even with average starting talent. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-04-learning-ability-gap: The fastest adaptive learners compound advantage even with average starting talent.",
+    "US interpretation: US labor markets reprice skills quickly; learning speed is economic protection.",
+    "Parallel lens A: Growth mindset",
+    "Parallel lens B: Meta-learning",
+    "Execution focus: convert The Largest Gap Is Learning Velocity into one weekly bounded experiment.",
+    "Risk guardrail: Can ignore opportunity inequality"
+  ],
+  "claims": [
+    "The Largest Gap Is Learning Velocity reframes the challenge as a systems problem: The fastest adaptive learners compound advantage even with average starting talent.",
+    "This subsection's US-market relevance is explicit: US labor markets reprice skills quickly; learning speed is economic protection.",
+    "Growth mindset provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "The Largest Gap Is Learning Velocity reframes the challenge as a systems problem: The fastest adaptive learners compound advantage even with average starting talent.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US labor markets reprice skills quickly; learning speed is economic protection.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Growth mindset provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Growth mindset",
+      "concept": "Growth mindset",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: The fastest adaptive learners compound advantage even with average starting talent."
+    },
+    {
+      "source": "Meta-learning",
+      "concept": "Meta-learning",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: The fastest adaptive learners compound advantage even with average starting talent."
+    },
+    {
+      "source": "Deliberate practice feedback loops",
+      "concept": "Deliberate practice feedback loops",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: The fastest adaptive learners compound advantage even with average starting talent."
+    }
+  ],
+  "tags": [
+    "comeback-execution",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-04-learning-ability-gap"
+  ],
+  "risk_notes": [
+    "Can ignore opportunity inequality",
+    "Needs accessible practice routines"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-04-comeback/sub-04-learning-ability-gap"
+}

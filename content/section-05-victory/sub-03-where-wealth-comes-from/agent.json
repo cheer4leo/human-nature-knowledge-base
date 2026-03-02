@@ -1,0 +1,99 @@
+{
+  "id": "sub-03-where-wealth-comes-from",
+  "section_id": "section-05-victory",
+  "title": "Where Wealth Actually Comes From",
+  "title_en": "Where Wealth Actually Comes From",
+  "title_zh": "财富从哪里来？",
+  "audience_angle": "US markets reward ownership layers far above salary optimization.",
+  "summary_en": "Where Wealth Actually Comes From explains the section's core strategic move: Wealth is built by creating scalable value, owning upside, and protecting downside over time. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《财富从哪里来？》强调的核心是：Wealth is built by creating scalable value, owning upside, and protecting downside over time. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-03-where-wealth-comes-from: Wealth is built by creating scalable value, owning upside, and protecting downside over time.",
+    "US interpretation: US markets reward ownership layers far above salary optimization.",
+    "Parallel lens A: Equity economics",
+    "Parallel lens B: Asymmetric returns",
+    "Execution focus: convert Where Wealth Actually Comes From into one weekly bounded experiment.",
+    "Risk guardrail: May ignore wage realities"
+  ],
+  "claims": [
+    "Where Wealth Actually Comes From reframes the challenge as a systems problem: Wealth is built by creating scalable value, owning upside, and protecting downside over time.",
+    "This subsection's US-market relevance is explicit: US markets reward ownership layers far above salary optimization.",
+    "Equity economics provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "Where Wealth Actually Comes From reframes the challenge as a systems problem: Wealth is built by creating scalable value, owning upside, and protecting downside over time.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US markets reward ownership layers far above salary optimization.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Equity economics provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Equity economics",
+      "concept": "Equity economics",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Wealth is built by creating scalable value, owning upside, and protecting downside over time."
+    },
+    {
+      "source": "Asymmetric returns",
+      "concept": "Asymmetric returns",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Wealth is built by creating scalable value, owning upside, and protecting downside over time."
+    },
+    {
+      "source": "Compounding capital",
+      "concept": "Compounding capital",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Wealth is built by creating scalable value, owning upside, and protecting downside over time."
+    }
+  ],
+  "tags": [
+    "strategic-victory",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-03-where-wealth-comes-from"
+  ],
+  "risk_notes": [
+    "May ignore wage realities",
+    "Needs staged wealth ladder"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-05-victory/sub-03-where-wealth-comes-from"
+}

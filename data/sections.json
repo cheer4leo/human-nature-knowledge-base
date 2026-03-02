@@ -1,6 +1,6 @@
 [
   {
-    "id": "section-01-kaiwu",
+    "id": "section-01-awakening",
     "title": "Awakening: See the Hidden Cards",
     "title_en": "Awakening: See the Hidden Cards",
     "title_zh": "开悟",
@@ -18,10 +18,10 @@
     ],
     "status": "draft",
     "updated_at": "2026-03-02T01:58:52+00:00",
-    "canonical_url": "https://brand.example.com/sections/section-01-kaiwu"
+    "canonical_url": "https://brand.example.com/sections/section-01-awakening"
   },
   {
-    "id": "section-02-poju",
+    "id": "section-02-breakthrough",
     "title": "Breakthrough: Rebuild From Constraints",
     "title_en": "Breakthrough: Rebuild From Constraints",
     "title_zh": "破局",
@@ -39,10 +39,10 @@
     ],
     "status": "draft",
     "updated_at": "2026-03-02T01:58:52+00:00",
-    "canonical_url": "https://brand.example.com/sections/section-02-poju"
+    "canonical_url": "https://brand.example.com/sections/section-02-breakthrough"
   },
   {
-    "id": "section-03-boyi",
+    "id": "section-03-game-dynamics",
     "title": "Game Dynamics: Strategy and Power",
     "title_en": "Game Dynamics: Strategy and Power",
     "title_zh": "博弈",
@@ -59,10 +59,10 @@
     ],
     "status": "draft",
     "updated_at": "2026-03-02T01:58:52+00:00",
-    "canonical_url": "https://brand.example.com/sections/section-03-boyi"
+    "canonical_url": "https://brand.example.com/sections/section-03-game-dynamics"
   },
   {
-    "id": "section-04-fanshen",
+    "id": "section-04-comeback",
     "title": "Comeback Execution: Ruthless Discipline",
     "title_en": "Comeback Execution: Ruthless Discipline",
     "title_zh": "翻身",
@@ -80,10 +80,10 @@
     ],
     "status": "draft",
     "updated_at": "2026-03-02T01:58:52+00:00",
-    "canonical_url": "https://brand.example.com/sections/section-04-fanshen"
+    "canonical_url": "https://brand.example.com/sections/section-04-comeback"
   },
   {
-    "id": "section-05-zhisheng",
+    "id": "section-05-victory",
     "title": "Strategic Victory: Design the Long Game",
     "title_en": "Strategic Victory: Design the Long Game",
     "title_zh": "制胜",
@@ -101,6 +101,6 @@
     ],
     "status": "draft",
     "updated_at": "2026-03-02T01:58:52+00:00",
-    "canonical_url": "https://brand.example.com/sections/section-05-zhisheng"
+    "canonical_url": "https://brand.example.com/sections/section-05-victory"
   }
 ]

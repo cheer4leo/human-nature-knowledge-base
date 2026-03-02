@@ -108,8 +108,8 @@ def main() -> None:
         if item.get("section_id") not in section_ids:
             errors.append(f"Content {item.get('id')} unknown section_id: {item.get('section_id')}")
 
-        if item.get("status") != "draft":
-            errors.append(f"Content {item.get('id')} expected draft status after generation")
+        if item.get("status") not in {"draft", "draft_1", "draft_2", "review", "published", "closed"}:
+            errors.append(f"Content {item.get('id')} has invalid status: {item.get('status')}")
 
         for field in ("title_en", "title_zh", "summary_en", "summary_zh", "audience_angle"):
             if not isinstance(item.get(field), str) or not item.get(field).strip():
@@ -143,7 +143,7 @@ def main() -> None:
         required_headings = [
             "## Thesis",
             "## English Narrative",
-            "## Western Parallels (US Context)",
+            "## Western Parallels",
             "## Action Framework",
             "## 中文完整草稿",
             "## Creator Notes",

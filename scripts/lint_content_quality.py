@@ -35,7 +35,7 @@ def main() -> None:
         section_dir = CONTENT_DIR / row["section_id"] / row["id"]
         human = (section_dir / "human.md").read_text(encoding="utf-8")
 
-        english_narrative = extract_between(human, "## English Narrative", "## Western Parallels (US Context)")
+        english_narrative = extract_between(human, "## English Narrative", "## Western Parallels")
         wc = english_word_count(english_narrative)
         if wc < 700 or wc > 1000:
             errors.append(f"{row['id']} English Narrative word count out of range: {wc}")
@@ -51,8 +51,15 @@ def main() -> None:
             if token in lowered:
                 errors.append(f"{row['id']} English Narrative contains placeholder token: {token}")
 
-        if "<YOUR STORY HERE>" not in human or "<YOUR CONTRARIAN TAKE HERE>" not in human:
-            errors.append(f"{row['id']} missing creator placeholders")
+        # Creator Notes must exist and contain either placeholders (unfilled) or real content (>50 words).
+        if "## Creator Notes" in human:
+            creator_notes = human.split("## Creator Notes", 1)[1]
+            has_placeholders = "<YOUR STORY HERE>" in creator_notes or "<MY PERSONAL STORY>" in creator_notes
+            has_real_content = english_word_count(creator_notes) > 50
+            if not has_placeholders and not has_real_content:
+                errors.append(f"{row['id']} Creator Notes must have placeholders or real content (>50 words)")
+        else:
+            errors.append(f"{row['id']} missing ## Creator Notes section")
 
         if len(row.get("western_parallels", [])) < 2:
             errors.append(f"{row['id']} must include at least 2 western_parallels")

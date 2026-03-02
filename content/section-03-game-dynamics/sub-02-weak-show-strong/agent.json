@@ -1,0 +1,99 @@
+{
+  "id": "sub-02-weak-show-strong",
+  "section_id": "section-03-game-dynamics",
+  "title": "The Weak Perform Strength; the Strong Signal Control",
+  "title_en": "The Weak Perform Strength; the Strong Signal Control",
+  "title_zh": "这个世界，弱者总在逞强，而强者都在示弱",
+  "audience_angle": "In US leadership, over-signaling confidence often exposes insecurity and weak judgment.",
+  "summary_en": "The Weak Perform Strength; the Strong Signal Control explains the section's core strategic move: True strength does not need constant display because it is backed by reserve capacity. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《这个世界，弱者总在逞强，而强者都在示弱》强调的核心是：True strength does not need constant display because it is backed by reserve capacity. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-02-weak-show-strong: True strength does not need constant display because it is backed by reserve capacity.",
+    "US interpretation: In US leadership, over-signaling confidence often exposes insecurity and weak judgment.",
+    "Parallel lens A: Sun Tzu appearance strategy",
+    "Parallel lens B: Executive presence research",
+    "Execution focus: convert The Weak Perform Strength; the Strong Signal Control into one weekly bounded experiment.",
+    "Risk guardrail: Could discourage assertiveness"
+  ],
+  "claims": [
+    "The Weak Perform Strength; the Strong Signal Control reframes the challenge as a systems problem: True strength does not need constant display because it is backed by reserve capacity.",
+    "This subsection's US-market relevance is explicit: In US leadership, over-signaling confidence often exposes insecurity and weak judgment.",
+    "Sun Tzu appearance strategy provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "The Weak Perform Strength; the Strong Signal Control reframes the challenge as a systems problem: True strength does not need constant display because it is backed by reserve capacity.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: In US leadership, over-signaling confidence often exposes insecurity and weak judgment.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Sun Tzu appearance strategy provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Sun Tzu appearance strategy",
+      "concept": "Sun Tzu appearance strategy",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: True strength does not need constant display because it is backed by reserve capacity."
+    },
+    {
+      "source": "Executive presence research",
+      "concept": "Executive presence research",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: True strength does not need constant display because it is backed by reserve capacity."
+    },
+    {
+      "source": "Power signaling",
+      "concept": "Power signaling",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: True strength does not need constant display because it is backed by reserve capacity."
+    }
+  ],
+  "tags": [
+    "game-dynamics",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-02-weak-show-strong"
+  ],
+  "risk_notes": [
+    "Could discourage assertiveness",
+    "Needs situational guidance"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-03-game-dynamics/sub-02-weak-show-strong"
+}

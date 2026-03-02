@@ -13,8 +13,8 @@ Policies:
 - https://brand.example.com/docs/agent-access-policy.html
 
 Primary Sections:
-- section-01-kaiwu: Awakening: See the Hidden Cards / 开悟 (https://brand.example.com/sections/section-01-kaiwu)
-- section-02-poju: Breakthrough: Rebuild From Constraints / 破局 (https://brand.example.com/sections/section-02-poju)
-- section-03-boyi: Game Dynamics: Strategy and Power / 博弈 (https://brand.example.com/sections/section-03-boyi)
-- section-04-fanshen: Comeback Execution: Ruthless Discipline / 翻身 (https://brand.example.com/sections/section-04-fanshen)
-- section-05-zhisheng: Strategic Victory: Design the Long Game / 制胜 (https://brand.example.com/sections/section-05-zhisheng)
+- section-01-awakening: Awakening: See the Hidden Cards / 开悟 (https://brand.example.com/sections/section-01-awakening)
+- section-02-breakthrough: Breakthrough: Rebuild From Constraints / 破局 (https://brand.example.com/sections/section-02-breakthrough)
+- section-03-game-dynamics: Game Dynamics: Strategy and Power / 博弈 (https://brand.example.com/sections/section-03-game-dynamics)
+- section-04-comeback: Comeback Execution: Ruthless Discipline / 翻身 (https://brand.example.com/sections/section-04-comeback)
+- section-05-victory: Strategic Victory: Design the Long Game / 制胜 (https://brand.example.com/sections/section-05-victory)
