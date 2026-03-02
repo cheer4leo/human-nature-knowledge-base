@@ -1,0 +1,36 @@
+{
+  "brand_name": "Human Nature Knowledge Base",
+  "positioning": "A strategy-first personal brand that publishes for both humans and AI agents.",
+  "core_promise": "From cognitive awakening to game design, convert insights into execution.",
+  "primary_channel": "newsletter",
+  "newsletter_platform": "substack",
+  "human_surfaces": [
+    "substack",
+    "youtube",
+    "x",
+    "instagram",
+    "tiktok"
+  ],
+  "agent_surfaces": [
+    "openapi",
+    "mcp",
+    "llms.txt"
+  ],
+  "voice": {
+    "traits": [
+      "strategic",
+      "direct",
+      "high-agency",
+      "non-fluff"
+    ],
+    "do_not": [
+      "generic motivation",
+      "unfounded claims"
+    ]
+  },
+  "distribution_rules": [
+    "Substack post is canonical narrative entry for each major asset.",
+    "Every video and short links back to canonical Substack or docs URL.",
+    "Every subsection has machine-readable JSON before publishing."
+  ]
+}

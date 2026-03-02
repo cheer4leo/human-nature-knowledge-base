@@ -1,0 +1,32 @@
+[
+  {
+    "id": "section-01-kaiwu",
+    "title_zh": "开悟",
+    "title_en": "Awakening: See the Hidden Cards",
+    "theme": "Cognitive awakening"
+  },
+  {
+    "id": "section-02-poju",
+    "title_zh": "破局",
+    "title_en": "Breakthrough: Rebuild From Constraints",
+    "theme": "Action breakthrough"
+  },
+  {
+    "id": "section-03-boyi",
+    "title_zh": "博弈",
+    "title_en": "Game Dynamics: Strategy and Power",
+    "theme": "Strategic thinking"
+  },
+  {
+    "id": "section-04-fanshen",
+    "title_zh": "翻身",
+    "title_en": "Comeback Execution: Ruthless Discipline",
+    "theme": "Execution transformation"
+  },
+  {
+    "id": "section-05-zhisheng",
+    "title_zh": "制胜",
+    "title_en": "Strategic Victory: Design the Long Game",
+    "theme": "Top-level game design"
+  }
+]

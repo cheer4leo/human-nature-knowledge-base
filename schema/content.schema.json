@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://brand.example.com/schema/content.schema.json",
+  "title": "SubsectionContent",
+  "type": "object",
+  "required": [
+    "id",
+    "section_id",
+    "title",
+    "title_en",
+    "title_zh",
+    "audience_angle",
+    "summary_en",
+    "summary_zh",
+    "key_points",
+    "claims",
+    "claim_confidence",
+    "actions",
+    "western_parallels",
+    "tags",
+    "human_assets",
+    "agent_meta",
+    "status",
+    "canonical_url"
+  ],
+  "properties": {
+    "id": { "type": "string", "pattern": "^sub-[0-9]{2}-[a-z0-9-]+$" },
+    "section_id": { "type": "string", "pattern": "^section-[0-9]{2}-[a-z0-9-]+$" },
+    "title": { "type": "string", "minLength": 1 },
+    "title_en": { "type": "string", "minLength": 1 },
+    "title_zh": { "type": "string", "minLength": 1 },
+    "audience_angle": { "type": "string", "minLength": 20 },
+    "summary_en": { "type": "string", "minLength": 120 },
+    "summary_zh": { "type": "string", "minLength": 40 },
+    "key_points": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 7,
+      "items": { "type": "string", "minLength": 8 }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": { "type": "string", "minLength": 12 }
+    },
+    "claim_confidence": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["claim", "confidence", "rationale"],
+        "properties": {
+          "claim": { "type": "string", "minLength": 12 },
+          "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+          "rationale": { "type": "string", "minLength": 16 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "actions": {
+      "type": "array",
+      "minItems": 4,
+      "maxItems": 6,
+      "items": { "type": "string", "minLength": 12 }
+    },
+    "western_parallels": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 4,
+      "items": {
+        "type": "object",
+        "required": ["source", "concept", "why_it_maps"],
+        "properties": {
+          "source": { "type": "string", "minLength": 2 },
+          "concept": { "type": "string", "minLength": 2 },
+          "why_it_maps": { "type": "string", "minLength": 20 }
+        },
+        "additionalProperties": false
+      }
+    },
+    "tags": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 10,
+      "items": { "type": "string", "minLength": 2 }
+    },
+    "risk_notes": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 5 }
+    },
+    "human_assets": {
+      "type": "object",
+      "required": ["article_url", "video_url", "short_urls"],
+      "properties": {
+        "article_url": { "type": "string" },
+        "video_url": { "type": "string" },
+        "short_urls": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "agent_meta": {
+      "type": "object",
+      "required": ["version", "updated_at", "language", "access_tier"],
+      "properties": {
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "updated_at": { "type": "string", "format": "date-time" },
+        "language": {
+          "type": "array",
+          "prefixItems": [
+            { "type": "string", "const": "en" },
+            { "type": "string", "const": "zh" }
+          ],
+          "items": false,
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "access_tier": { "type": "string", "enum": ["open", "gated", "private"] }
+      },
+      "additionalProperties": false
+    },
+    "status": {
+      "type": "string",
+      "enum": ["draft", "published", "closed"]
+    },
+    "canonical_url": { "type": "string", "format": "uri" }
+  },
+  "additionalProperties": false
+}

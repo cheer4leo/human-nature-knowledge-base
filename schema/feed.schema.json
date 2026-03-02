@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://brand.example.com/schema/feed.schema.json",
+  "title": "FeedItem",
+  "type": "object",
+  "required": ["id", "content_id", "type", "published_at", "url"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^feed-[0-9]{4}-[0-9]{2}-[0-9]{3}$" },
+    "content_id": { "type": "string", "pattern": "^sub-[0-9]{2}-[a-z0-9-]+$" },
+    "section_id": { "type": "string", "pattern": "^section-[0-9]{2}-[a-z0-9-]+$" },
+    "type": { "type": "string", "enum": ["article", "video", "short", "update"] },
+    "published_at": { "type": "string", "format": "date-time" },
+    "url": { "type": "string", "format": "uri" },
+    "language_priority": {
+      "type": "string",
+      "enum": ["en-first", "zh-first"]
+    }
+  },
+  "additionalProperties": false
+}

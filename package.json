@@ -1,0 +1,21 @@
+{
+  "name": "dual-audience-content-platform",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Human + agent content platform with Cloudflare API and MCP server.",
+  "scripts": {
+    "bootstrap": "python3 scripts/bootstrap_content.py",
+    "generate:drafts": "python3 scripts/generate_drafts.py",
+    "generate:discovery": "python3 scripts/generate_discovery.py",
+    "export:matrix": "python3 scripts/export_overview_matrix.py",
+    "validate": "python3 scripts/validate_content.py",
+    "lint:content": "python3 scripts/lint_content_quality.py",
+    "test:contract": "python3 scripts/test_api_contract.py",
+    "test:mcp": "python3 scripts/test_mcp_contract.py",
+    "test:abuse": "python3 scripts/test_rate_limit_simulation.py",
+    "test": "python3 scripts/validate_content.py && python3 scripts/lint_content_quality.py && python3 scripts/test_api_contract.py && python3 scripts/test_mcp_contract.py && python3 scripts/test_rate_limit_simulation.py"
+  },
+  "devDependencies": {
+    "wrangler": "^4.6.0"
+  }
+}

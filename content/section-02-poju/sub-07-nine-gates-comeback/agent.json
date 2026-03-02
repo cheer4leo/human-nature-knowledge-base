@@ -1,0 +1,99 @@
+{
+  "id": "sub-07-nine-gates-comeback",
+  "section_id": "section-02-poju",
+  "title": "Nine Gates of a Real Comeback",
+  "title_en": "Nine Gates of a Real Comeback",
+  "title_zh": "想逆风翻盘，必须破这九道关",
+  "audience_angle": "US audiences want hacks; this model reframes comeback as staged architecture.",
+  "summary_en": "Nine Gates of a Real Comeback explains the section's core strategic move: Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《想逆风翻盘，必须破这九道关》强调的核心是：Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-07-nine-gates-comeback: Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems.",
+    "US interpretation: US audiences want hacks; this model reframes comeback as staged architecture.",
+    "Parallel lens A: Hero's journey stages",
+    "Parallel lens B: Behavior architecture",
+    "Execution focus: convert Nine Gates of a Real Comeback into one weekly bounded experiment.",
+    "Risk guardrail: Can become too complex"
+  ],
+  "claims": [
+    "Nine Gates of a Real Comeback reframes the challenge as a systems problem: Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems.",
+    "This subsection's US-market relevance is explicit: US audiences want hacks; this model reframes comeback as staged architecture.",
+    "Hero's journey stages provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "Nine Gates of a Real Comeback reframes the challenge as a systems problem: Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US audiences want hacks; this model reframes comeback as staged architecture.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Hero's journey stages provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Hero's journey stages",
+      "concept": "Hero's journey stages",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems."
+    },
+    {
+      "source": "Behavior architecture",
+      "concept": "Behavior architecture",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems."
+    },
+    {
+      "source": "Systems thinking",
+      "concept": "Systems thinking",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems."
+    }
+  ],
+  "tags": [
+    "breakthrough",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-07-nine-gates-comeback"
+  ],
+  "risk_notes": [
+    "Can become too complex",
+    "Needs simple sequencing"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-02-poju/sub-07-nine-gates-comeback"
+}

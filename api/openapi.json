@@ -1,0 +1,151 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Dual-Audience Content API",
+    "version": "1.1.0",
+    "description": "API for section/subsection content delivery for humans and agents."
+  },
+  "servers": [
+    { "url": "https://api.brand.example.com" }
+  ],
+  "paths": {
+    "/v1/sections": {
+      "get": {
+        "summary": "List all sections",
+        "responses": {
+          "200": {
+            "description": "A list of sections",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "version": { "type": "string" },
+                    "updated_at": { "type": "string", "format": "date-time" },
+                    "data": {
+                      "type": "array",
+                      "items": { "$ref": "../schema/section.schema.json" }
+                    }
+                  },
+                  "required": ["version", "updated_at", "data"]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/sections/{section_id}": {
+      "get": {
+        "summary": "Get one section",
+        "parameters": [
+          {
+            "name": "section_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": { "description": "Section detail" },
+          "404": { "description": "Not found" }
+        }
+      }
+    },
+    "/v1/content/{content_id}": {
+      "get": {
+        "summary": "Get one subsection content",
+        "parameters": [
+          {
+            "name": "content_id",
+            "in": "path",
+            "required": true,
+            "schema": { "type": "string" }
+          },
+          {
+            "name": "lang",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["zh", "en"] }
+          }
+        ],
+        "responses": {
+          "200": { "description": "Subsection detail" },
+          "404": { "description": "Not found" }
+        }
+      }
+    },
+    "/v1/content": {
+      "get": {
+        "summary": "Search and filter subsection content",
+        "parameters": [
+          {
+            "name": "section_id",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string" }
+          },
+          {
+            "name": "lang",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["zh", "en"] }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "integer", "minimum": 1, "maximum": 100 }
+          }
+        ],
+        "responses": {
+          "200": { "description": "Filtered content list" }
+        }
+      }
+    },
+    "/v1/feed": {
+      "get": {
+        "summary": "List recent feed items",
+        "parameters": [
+          {
+            "name": "type",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "string", "enum": ["article", "video", "short", "update"] }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": { "type": "integer", "minimum": 1, "maximum": 200 }
+          }
+        ],
+        "responses": {
+          "200": { "description": "Feed list" }
+        }
+      }
+    },
+    "/v1/llms": {
+      "get": {
+        "summary": "Get agent discovery file locations",
+        "responses": {
+          "200": { "description": "Discovery links" }
+        }
+      }
+    },
+    "/v1/health": {
+      "get": {
+        "summary": "Health check",
+        "responses": {
+          "200": { "description": "Healthy" }
+        }
+      }
+    }
+  }
+}

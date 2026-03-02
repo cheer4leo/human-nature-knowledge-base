@@ -1,0 +1,99 @@
+{
+  "id": "sub-07-how-people-become-clear",
+  "section_id": "section-01-kaiwu",
+  "title": "How People Become Clear: Experience, Reflection, Integration",
+  "title_en": "How People Become Clear: Experience, Reflection, Integration",
+  "title_zh": "人是怎么活明白的",
+  "audience_angle": "Knowledge workers in the US consume ideas quickly but integrate them slowly.",
+  "summary_en": "How People Become Clear: Experience, Reflection, Integration explains the section's core strategic move: Clarity comes from iterative reflection on reality, not from collecting motivational slogans. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《人是怎么活明白的》强调的核心是：Clarity comes from iterative reflection on reality, not from collecting motivational slogans. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-07-how-people-become-clear: Clarity comes from iterative reflection on reality, not from collecting motivational slogans.",
+    "US interpretation: Knowledge workers in the US consume ideas quickly but integrate them slowly.",
+    "Parallel lens A: Kolb experiential learning cycle",
+    "Parallel lens B: Stoic evening reflection",
+    "Execution focus: convert How People Become Clear: Experience, Reflection, Integration into one weekly bounded experiment.",
+    "Risk guardrail: Could sound anti-learning resources"
+  ],
+  "claims": [
+    "How People Become Clear: Experience, Reflection, Integration reframes the challenge as a systems problem: Clarity comes from iterative reflection on reality, not from collecting motivational slogans.",
+    "This subsection's US-market relevance is explicit: Knowledge workers in the US consume ideas quickly but integrate them slowly.",
+    "Kolb experiential learning cycle provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "How People Become Clear: Experience, Reflection, Integration reframes the challenge as a systems problem: Clarity comes from iterative reflection on reality, not from collecting motivational slogans.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: Knowledge workers in the US consume ideas quickly but integrate them slowly.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Kolb experiential learning cycle provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Kolb experiential learning cycle",
+      "concept": "Kolb experiential learning cycle",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Clarity comes from iterative reflection on reality, not from collecting motivational slogans."
+    },
+    {
+      "source": "Stoic evening reflection",
+      "concept": "Stoic evening reflection",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Clarity comes from iterative reflection on reality, not from collecting motivational slogans."
+    },
+    {
+      "source": "Cognitive behavioral reframing",
+      "concept": "Cognitive behavioral reframing",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Clarity comes from iterative reflection on reality, not from collecting motivational slogans."
+    }
+  ],
+  "tags": [
+    "awakening",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-07-how-people-become-clear"
+  ],
+  "risk_notes": [
+    "Could sound anti-learning resources",
+    "Must distinguish information vs integration"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-01-kaiwu/sub-07-how-people-become-clear"
+}

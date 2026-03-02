@@ -1,0 +1,99 @@
+{
+  "id": "sub-02-self-interest-form",
+  "section_id": "section-05-zhisheng",
+  "title": "Advanced Self-Interest Often Wears a Generous Face",
+  "title_en": "Advanced Self-Interest Often Wears a Generous Face",
+  "title_zh": "极致的自私，总以无私的形式出现",
+  "audience_angle": "US brand and business ecosystems reward visible contribution that also compounds private leverage.",
+  "summary_en": "Advanced Self-Interest Often Wears a Generous Face explains the section's core strategic move: The most durable self-interest aligns personal upside with value delivered to others. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《极致的自私，总以无私的形式出现》强调的核心是：The most durable self-interest aligns personal upside with value delivered to others. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-02-self-interest-form: The most durable self-interest aligns personal upside with value delivered to others.",
+    "US interpretation: US brand and business ecosystems reward visible contribution that also compounds private leverage.",
+    "Parallel lens A: Enlightened self-interest",
+    "Parallel lens B: Adam Grant give and take",
+    "Execution focus: convert Advanced Self-Interest Often Wears a Generous Face into one weekly bounded experiment.",
+    "Risk guardrail: Can breed distrust if framed cynically"
+  ],
+  "claims": [
+    "Advanced Self-Interest Often Wears a Generous Face reframes the challenge as a systems problem: The most durable self-interest aligns personal upside with value delivered to others.",
+    "This subsection's US-market relevance is explicit: US brand and business ecosystems reward visible contribution that also compounds private leverage.",
+    "Enlightened self-interest provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "Advanced Self-Interest Often Wears a Generous Face reframes the challenge as a systems problem: The most durable self-interest aligns personal upside with value delivered to others.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US brand and business ecosystems reward visible contribution that also compounds private leverage.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Enlightened self-interest provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Enlightened self-interest",
+      "concept": "Enlightened self-interest",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: The most durable self-interest aligns personal upside with value delivered to others."
+    },
+    {
+      "source": "Adam Grant give and take",
+      "concept": "Adam Grant give and take",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: The most durable self-interest aligns personal upside with value delivered to others."
+    },
+    {
+      "source": "Stakeholder capitalism",
+      "concept": "Stakeholder capitalism",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: The most durable self-interest aligns personal upside with value delivered to others."
+    }
+  ],
+  "tags": [
+    "strategic-victory",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-02-self-interest-form"
+  ],
+  "risk_notes": [
+    "Can breed distrust if framed cynically",
+    "Needs transparency standard"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-05-zhisheng/sub-02-self-interest-form"
+}

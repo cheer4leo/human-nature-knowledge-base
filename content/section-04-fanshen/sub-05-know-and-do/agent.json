@@ -1,0 +1,99 @@
+{
+  "id": "sub-05-know-and-do",
+  "section_id": "section-04-fanshen",
+  "title": "Knowing Is Not Getting: Execution Closes the Gap",
+  "title_en": "Knowing Is Not Getting: Execution Closes the Gap",
+  "title_zh": "知道，并做到，才能得到",
+  "audience_angle": "US content abundance creates false progress unless execution systems are installed.",
+  "summary_en": "Knowing Is Not Getting: Execution Closes the Gap explains the section's core strategic move: Knowledge without behavior change is cognitive decoration, not transformation. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《知道，并做到，才能得到》强调的核心是：Knowledge without behavior change is cognitive decoration, not transformation. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-05-know-and-do: Knowledge without behavior change is cognitive decoration, not transformation.",
+    "US interpretation: US content abundance creates false progress unless execution systems are installed.",
+    "Parallel lens A: Implementation intentions",
+    "Parallel lens B: Behavior design",
+    "Execution focus: convert Knowing Is Not Getting: Execution Closes the Gap into one weekly bounded experiment.",
+    "Risk guardrail: Can oversimplify complex change"
+  ],
+  "claims": [
+    "Knowing Is Not Getting: Execution Closes the Gap reframes the challenge as a systems problem: Knowledge without behavior change is cognitive decoration, not transformation.",
+    "This subsection's US-market relevance is explicit: US content abundance creates false progress unless execution systems are installed.",
+    "Implementation intentions provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "Knowing Is Not Getting: Execution Closes the Gap reframes the challenge as a systems problem: Knowledge without behavior change is cognitive decoration, not transformation.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US content abundance creates false progress unless execution systems are installed.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Implementation intentions provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Implementation intentions",
+      "concept": "Implementation intentions",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Knowledge without behavior change is cognitive decoration, not transformation."
+    },
+    {
+      "source": "Behavior design",
+      "concept": "Behavior design",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Knowledge without behavior change is cognitive decoration, not transformation."
+    },
+    {
+      "source": "Execution discipline",
+      "concept": "Execution discipline",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Knowledge without behavior change is cognitive decoration, not transformation."
+    }
+  ],
+  "tags": [
+    "comeback-execution",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-05-know-and-do"
+  ],
+  "risk_notes": [
+    "Can oversimplify complex change",
+    "Needs minimum viable action model"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-04-fanshen/sub-05-know-and-do"
+}

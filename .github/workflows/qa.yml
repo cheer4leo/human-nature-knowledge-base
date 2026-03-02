@@ -1,0 +1,22 @@
+name: QA
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run content validations
+        run: |
+          python3 scripts/validate_content.py
+          python3 scripts/lint_content_quality.py
+          python3 scripts/test_api_contract.py
+          python3 scripts/test_mcp_contract.py
+          python3 scripts/test_rate_limit_simulation.py

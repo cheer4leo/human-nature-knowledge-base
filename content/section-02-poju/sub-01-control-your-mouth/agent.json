@@ -1,0 +1,99 @@
+{
+  "id": "sub-01-control-your-mouth",
+  "section_id": "section-02-poju",
+  "title": "Adult Rule One: Control Your Mouth, Protect Your Trajectory",
+  "title_en": "Adult Rule One: Control Your Mouth, Protect Your Trajectory",
+  "title_zh": "成年人的第一课：管住嘴",
+  "audience_angle": "In US corporate settings, reputational damage spreads faster than formal performance data.",
+  "summary_en": "Adult Rule One: Control Your Mouth, Protect Your Trajectory explains the section's core strategic move: Speech discipline protects optionality; careless words create permanent strategic costs. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《成年人的第一课：管住嘴》强调的核心是：Speech discipline protects optionality; careless words create permanent strategic costs. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-01-control-your-mouth: Speech discipline protects optionality; careless words create permanent strategic costs.",
+    "US interpretation: In US corporate settings, reputational damage spreads faster than formal performance data.",
+    "Parallel lens A: Stoic restraint",
+    "Parallel lens B: Reputation economics",
+    "Execution focus: convert Adult Rule One: Control Your Mouth, Protect Your Trajectory into one weekly bounded experiment.",
+    "Risk guardrail: May be mistaken for silence at all times"
+  ],
+  "claims": [
+    "Adult Rule One: Control Your Mouth, Protect Your Trajectory reframes the challenge as a systems problem: Speech discipline protects optionality; careless words create permanent strategic costs.",
+    "This subsection's US-market relevance is explicit: In US corporate settings, reputational damage spreads faster than formal performance data.",
+    "Stoic restraint provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "Adult Rule One: Control Your Mouth, Protect Your Trajectory reframes the challenge as a systems problem: Speech discipline protects optionality; careless words create permanent strategic costs.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: In US corporate settings, reputational damage spreads faster than formal performance data.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Stoic restraint provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Stoic restraint",
+      "concept": "Stoic restraint",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Speech discipline protects optionality; careless words create permanent strategic costs."
+    },
+    {
+      "source": "Reputation economics",
+      "concept": "Reputation economics",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Speech discipline protects optionality; careless words create permanent strategic costs."
+    },
+    {
+      "source": "High-stakes communication",
+      "concept": "High-stakes communication",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Speech discipline protects optionality; careless words create permanent strategic costs."
+    }
+  ],
+  "tags": [
+    "breakthrough",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-01-control-your-mouth"
+  ],
+  "risk_notes": [
+    "May be mistaken for silence at all times",
+    "Needs distinction between courage and impulsiveness"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-02-poju/sub-01-control-your-mouth"
+}

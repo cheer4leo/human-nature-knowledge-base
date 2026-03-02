@@ -1,0 +1,99 @@
+{
+  "id": "sub-01-two-core-abilities",
+  "section_id": "section-05-zhisheng",
+  "title": "Top Minds Combine Insight and Execution",
+  "title_en": "Top Minds Combine Insight and Execution",
+  "title_zh": "顶级聪明人，必须具备两种能力",
+  "audience_angle": "US professionals often specialize in strategy talk or operations grind, rarely both.",
+  "summary_en": "Top Minds Combine Insight and Execution explains the section's core strategic move: Seeing clearly and acting decisively must coexist; either one alone is insufficient. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《顶级聪明人，必须具备两种能力》强调的核心是：Seeing clearly and acting decisively must coexist; either one alone is insufficient. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-01-two-core-abilities: Seeing clearly and acting decisively must coexist; either one alone is insufficient.",
+    "US interpretation: US professionals often specialize in strategy talk or operations grind, rarely both.",
+    "Parallel lens A: Strategic leadership models",
+    "Parallel lens B: Thinker-doer integration",
+    "Execution focus: convert Top Minds Combine Insight and Execution into one weekly bounded experiment.",
+    "Risk guardrail: Can feel abstract"
+  ],
+  "claims": [
+    "Top Minds Combine Insight and Execution reframes the challenge as a systems problem: Seeing clearly and acting decisively must coexist; either one alone is insufficient.",
+    "This subsection's US-market relevance is explicit: US professionals often specialize in strategy talk or operations grind, rarely both.",
+    "Strategic leadership models provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "Top Minds Combine Insight and Execution reframes the challenge as a systems problem: Seeing clearly and acting decisively must coexist; either one alone is insufficient.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US professionals often specialize in strategy talk or operations grind, rarely both.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Strategic leadership models provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Strategic leadership models",
+      "concept": "Strategic leadership models",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Seeing clearly and acting decisively must coexist; either one alone is insufficient."
+    },
+    {
+      "source": "Thinker-doer integration",
+      "concept": "Thinker-doer integration",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Seeing clearly and acting decisively must coexist; either one alone is insufficient."
+    },
+    {
+      "source": "Dual operating system",
+      "concept": "Dual operating system",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: Seeing clearly and acting decisively must coexist; either one alone is insufficient."
+    }
+  ],
+  "tags": [
+    "strategic-victory",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-01-two-core-abilities"
+  ],
+  "risk_notes": [
+    "Can feel abstract",
+    "Needs capability-building path"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-05-zhisheng/sub-01-two-core-abilities"
+}

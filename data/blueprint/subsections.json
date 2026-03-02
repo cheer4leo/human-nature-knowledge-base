@@ -1,0 +1,750 @@
+[
+  {
+    "id": "sub-01-human-nature",
+    "section_id": "section-01-kaiwu",
+    "title_zh": "人性的本质：因缺有需，趋利避害",
+    "title_en": "Human Nature Decoded: Need, Incentive, and Avoidance",
+    "core_insight": "People do not act from abstract morality first; they move toward unmet needs and away from perceived risk.",
+    "us_angle": "US professionals misread intentions when they ignore incentive structures inside teams and markets.",
+    "western_parallel_candidates": [
+      "Maslow's hierarchy of needs",
+      "Kahneman and Tversky loss aversion",
+      "Incentive design in behavioral economics"
+    ],
+    "risk_notes": [
+      "Can sound cynical if detached from ethics",
+      "May overgeneralize if context is ignored"
+    ]
+  },
+  {
+    "id": "sub-02-why-you-get-hurt",
+    "section_id": "section-01-kaiwu",
+    "title_zh": "为什么受伤的总是你？",
+    "title_en": "Why You Keep Getting Hurt: The Cost-Benefit Reality",
+    "core_insight": "Repeated interpersonal harm usually signals weak boundaries and a predictable reward for the other side.",
+    "us_angle": "In high-performance workplaces, agreeable people are often overloaded until they create explicit limits.",
+    "western_parallel_candidates": [
+      "Boundary theory in psychology",
+      "Social exchange theory",
+      "Robert Greene power dynamics"
+    ],
+    "risk_notes": [
+      "Can be misused to justify hostility",
+      "Needs nuance for family or trauma cases"
+    ]
+  },
+  {
+    "id": "sub-03-pain-awakens",
+    "section_id": "section-01-kaiwu",
+    "title_zh": "人是叫不醒的，只能痛醒",
+    "title_en": "People Rarely Wake Up by Advice; They Wake Up by Pain",
+    "core_insight": "Deep change often happens only after consequences make old stories too expensive to keep.",
+    "us_angle": "US self-improvement culture overweights inspiration and underweights consequence-driven redesign.",
+    "western_parallel_candidates": [
+      "Taleb antifragility",
+      "Behavioral change through disconfirming evidence",
+      "Viktor Frankl meaning under suffering"
+    ],
+    "risk_notes": [
+      "Could romanticize pain if framed poorly",
+      "Needs emphasis on safe learning loops"
+    ]
+  },
+  {
+    "id": "sub-04-what-is-love",
+    "section_id": "section-01-kaiwu",
+    "title_zh": "到底什么是爱？",
+    "title_en": "What Love Actually Is: Commitment, Structure, and Growth",
+    "core_insight": "Sustainable love is not pure emotion; it is repeated commitment under clear boundaries and mutual growth.",
+    "us_angle": "Many US couples confuse intensity with compatibility and avoid governance conversations.",
+    "western_parallel_candidates": [
+      "Attachment theory",
+      "Gottman relationship research",
+      "Erich Fromm art of loving"
+    ],
+    "risk_notes": [
+      "Could sound transactional without warmth",
+      "Needs balance between freedom and duty"
+    ]
+  },
+  {
+    "id": "sub-05-social-identity-relationships",
+    "section_id": "section-01-kaiwu",
+    "title_zh": "关系的本质，取决于双方的社会身份",
+    "title_en": "Relationships Follow Identity and Status Signals",
+    "core_insight": "How people treat you is strongly mediated by perceived role, status, and leverage.",
+    "us_angle": "Career mobility in the US often depends on role signaling as much as competence.",
+    "western_parallel_candidates": [
+      "Bourdieu social capital",
+      "Status characteristics theory",
+      "Signaling theory"
+    ],
+    "risk_notes": [
+      "Can be interpreted as elitism",
+      "Needs reminder that identity can be rebuilt"
+    ]
+  },
+  {
+    "id": "sub-06-high-dimensional-intimacy",
+    "section_id": "section-01-kaiwu",
+    "title_zh": "这才是高维度的亲密关系",
+    "title_en": "High-Level Intimacy: Mutual Ascent, Not Mutual Drain",
+    "core_insight": "High-quality intimacy compounds when both people improve capacity and reduce hidden resentment.",
+    "us_angle": "US audiences value emotional honesty but often skip shared systems for long-term partnership.",
+    "western_parallel_candidates": [
+      "Interdependence theory",
+      "Adult development stages",
+      "Radical candor principles"
+    ],
+    "risk_notes": [
+      "Can feel demanding for unstable couples",
+      "Needs practical entry points"
+    ]
+  },
+  {
+    "id": "sub-07-how-people-become-clear",
+    "section_id": "section-01-kaiwu",
+    "title_zh": "人是怎么活明白的",
+    "title_en": "How People Become Clear: Experience, Reflection, Integration",
+    "core_insight": "Clarity comes from iterative reflection on reality, not from collecting motivational slogans.",
+    "us_angle": "Knowledge workers in the US consume ideas quickly but integrate them slowly.",
+    "western_parallel_candidates": [
+      "Kolb experiential learning cycle",
+      "Stoic evening reflection",
+      "Cognitive behavioral reframing"
+    ],
+    "risk_notes": [
+      "Could sound anti-learning resources",
+      "Must distinguish information vs integration"
+    ]
+  },
+  {
+    "id": "sub-08-stable-poverty",
+    "section_id": "section-01-kaiwu",
+    "title_zh": "你为什么穷得很稳定？",
+    "title_en": "Why Poverty Can Become Stable: Pattern, Not Fate",
+    "core_insight": "Stable financial struggle often comes from repeated identity-level decisions, not one bad year.",
+    "us_angle": "US income upside exists, but debt habits and short-term status spending neutralize gains.",
+    "western_parallel_candidates": [
+      "Behavioral finance",
+      "Scarcity mindset research",
+      "Atomic habits compounding"
+    ],
+    "risk_notes": [
+      "Can sound victim-blaming",
+      "Must acknowledge structural constraints"
+    ]
+  },
+  {
+    "id": "sub-09-low-point-destiny",
+    "section_id": "section-01-kaiwu",
+    "title_zh": "低谷期是用来改命的",
+    "title_en": "Rock Bottom as Leverage: Rebuild on Hard Truth",
+    "core_insight": "A low point can become strategic leverage because old identity defenses are temporarily weakened.",
+    "us_angle": "Career resets in the US are normal when reframed as portfolio redesign, not personal failure.",
+    "western_parallel_candidates": [
+      "Post-traumatic growth",
+      "Dalio pain-reflection-progress",
+      "Identity-based behavior change"
+    ],
+    "risk_notes": [
+      "Could minimize real hardship",
+      "Needs concrete safety-first steps"
+    ]
+  },
+  {
+    "id": "sub-01-control-your-mouth",
+    "section_id": "section-02-poju",
+    "title_zh": "成年人的第一课：管住嘴",
+    "title_en": "Adult Rule One: Control Your Mouth, Protect Your Trajectory",
+    "core_insight": "Speech discipline protects optionality; careless words create permanent strategic costs.",
+    "us_angle": "In US corporate settings, reputational damage spreads faster than formal performance data.",
+    "western_parallel_candidates": [
+      "Stoic restraint",
+      "Reputation economics",
+      "High-stakes communication"
+    ],
+    "risk_notes": [
+      "May be mistaken for silence at all times",
+      "Needs distinction between courage and impulsiveness"
+    ]
+  },
+  {
+    "id": "sub-02-change-fate-break-circle",
+    "section_id": "section-02-poju",
+    "title_zh": "一个人想改命，从破圈开始",
+    "title_en": "If You Want a New Life, Build a New Circle",
+    "core_insight": "Your environment sets your default standards; circle change is identity change in practice.",
+    "us_angle": "US career acceleration is frequently network-mediated rather than purely merit-mediated.",
+    "western_parallel_candidates": [
+      "Social network effects",
+      "Jim Rohn proximity principle",
+      "Weak ties theory"
+    ],
+    "risk_notes": [
+      "Could encourage opportunism",
+      "Needs guidance on reciprocity"
+    ]
+  },
+  {
+    "id": "sub-03-why-mentors-help",
+    "section_id": "section-02-poju",
+    "title_zh": "贵人为什么要帮你？",
+    "title_en": "Why Powerful People Help: Value Before Visibility",
+    "core_insight": "Mentorship is earned through contribution clarity, reliability, and low-friction collaboration.",
+    "us_angle": "US mentors respond to signal quality and execution energy, not generic admiration.",
+    "western_parallel_candidates": [
+      "Reciprocity norm",
+      "Never Eat Alone",
+      "Sponsor vs mentor distinction"
+    ],
+    "risk_notes": [
+      "Can sound transactional",
+      "Needs ethics of mutual benefit"
+    ]
+  },
+  {
+    "id": "sub-04-how-strong-are-forged",
+    "section_id": "section-02-poju",
+    "title_zh": "强者是如何炼成的？",
+    "title_en": "How the Strong Are Forged: Constraint Training",
+    "core_insight": "Strength is built through repeated exposure to controlled difficulty and honest self-audit.",
+    "us_angle": "US achievement culture often confuses visibility with resilience capacity.",
+    "western_parallel_candidates": [
+      "Deliberate practice",
+      "Stress inoculation",
+      "Goggins discipline model"
+    ],
+    "risk_notes": [
+      "Could encourage burnout",
+      "Needs recovery protocol emphasis"
+    ]
+  },
+  {
+    "id": "sub-05-why-you-deserve-money",
+    "section_id": "section-02-poju",
+    "title_zh": "你凭什么赚到钱？",
+    "title_en": "Why You Deserve to Earn: Value, Leverage, and Trust",
+    "core_insight": "Income tracks delivered value multiplied by leverage and market trust, not effort hours alone.",
+    "us_angle": "US market rewards packaging and distribution as much as technical competence.",
+    "western_parallel_candidates": [
+      "Naval leverage principles",
+      "Value creation economics",
+      "Trust as transaction lubricant"
+    ],
+    "risk_notes": [
+      "Can devalue invisible labor",
+      "Needs clarity on long-term compounding"
+    ]
+  },
+  {
+    "id": "sub-06-operate-yourself-as-asset",
+    "section_id": "section-02-poju",
+    "title_zh": "真正聪明的人，都把自己当成资产经营",
+    "title_en": "Operate Yourself Like an Asset Portfolio",
+    "core_insight": "Treating yourself as an asset forces deliberate allocation of attention, skills, and reputation.",
+    "us_angle": "In the US creator and knowledge economy, personal asset management outperforms passive career drift.",
+    "western_parallel_candidates": [
+      "Drucker managing oneself",
+      "Career capital theory",
+      "Portfolio strategy"
+    ],
+    "risk_notes": [
+      "Can feel cold if identity is reduced to ROI",
+      "Needs meaning layer beyond optimization"
+    ]
+  },
+  {
+    "id": "sub-07-nine-gates-comeback",
+    "section_id": "section-02-poju",
+    "title_zh": "想逆风翻盘，必须破这九道关",
+    "title_en": "Nine Gates of a Real Comeback",
+    "core_insight": "Turnarounds require staged breakthroughs across mindset, behavior, relationships, and systems.",
+    "us_angle": "US audiences want hacks; this model reframes comeback as staged architecture.",
+    "western_parallel_candidates": [
+      "Hero's journey stages",
+      "Behavior architecture",
+      "Systems thinking"
+    ],
+    "risk_notes": [
+      "Can become too complex",
+      "Needs simple sequencing"
+    ]
+  },
+  {
+    "id": "sub-08-accept-not-endure",
+    "section_id": "section-02-poju",
+    "title_zh": "强者不忍受，只接受",
+    "title_en": "The Strong Do Not Endure Blindly; They Accept and Reposition",
+    "core_insight": "Acceptance ends emotional resistance and frees cognitive bandwidth for strategic action.",
+    "us_angle": "US performance culture glorifies grit, but acceptance is often the real pivot point.",
+    "western_parallel_candidates": [
+      "Stoic amor fati",
+      "ACT therapy acceptance",
+      "Frankl response freedom"
+    ],
+    "risk_notes": [
+      "Could be confused with passivity",
+      "Needs action linkage"
+    ]
+  },
+  {
+    "id": "sub-09-high-cognition-ruthless",
+    "section_id": "section-02-poju",
+    "title_zh": "认知越高的人，越无情",
+    "title_en": "Higher Cognition Looks Ruthless Because It Is Boundary-Clear",
+    "core_insight": "Clarity at higher levels often appears cold because it prioritizes long-term truth over short-term comfort.",
+    "us_angle": "US managers often avoid hard calls and pay hidden costs later.",
+    "western_parallel_candidates": [
+      "First principles decision-making",
+      "Radical candor",
+      "High agency leadership"
+    ],
+    "risk_notes": [
+      "Can justify cruelty if distorted",
+      "Needs compassion + boundaries framing"
+    ]
+  },
+  {
+    "id": "sub-01-smart-vs-honest",
+    "section_id": "section-03-boyi",
+    "title_zh": "聪明人吃老实人，老天爷吃聪明人",
+    "title_en": "When Cleverness Exploits, Reality Eventually Collects",
+    "core_insight": "Short-term exploitation can win locally, but overreach compounds reputational and systemic backlash.",
+    "us_angle": "US startup and finance cultures reward edge, but unchecked edge creates trust collapse.",
+    "western_parallel_candidates": [
+      "Repeated game theory",
+      "Reputation compounding",
+      "Moral hazard"
+    ],
+    "risk_notes": [
+      "May read as fatalism",
+      "Needs emphasis on sustainable advantage"
+    ]
+  },
+  {
+    "id": "sub-02-weak-show-strong",
+    "section_id": "section-03-boyi",
+    "title_zh": "这个世界，弱者总在逞强，而强者都在示弱",
+    "title_en": "The Weak Perform Strength; the Strong Signal Control",
+    "core_insight": "True strength does not need constant display because it is backed by reserve capacity.",
+    "us_angle": "In US leadership, over-signaling confidence often exposes insecurity and weak judgment.",
+    "western_parallel_candidates": [
+      "Sun Tzu appearance strategy",
+      "Executive presence research",
+      "Power signaling"
+    ],
+    "risk_notes": [
+      "Could discourage assertiveness",
+      "Needs situational guidance"
+    ]
+  },
+  {
+    "id": "sub-03-balance-as-mastery",
+    "section_id": "section-03-boyi",
+    "title_zh": "做事的最高境界：平衡",
+    "title_en": "Mastery Is Dynamic Balance, Not Maximal Force",
+    "core_insight": "Sustained wins come from balancing speed and quality, ambition and restraint, offense and defense.",
+    "us_angle": "US operators over-index on intensity; balanced systems outperform over long horizons.",
+    "western_parallel_candidates": [
+      "Nash equilibrium intuition",
+      "Yerkes-Dodson arousal curve",
+      "Antifragile barbell"
+    ],
+    "risk_notes": [
+      "Can sound vague",
+      "Needs measurable balancing metrics"
+    ]
+  },
+  {
+    "id": "sub-04-reverse-operations",
+    "section_id": "section-03-boyi",
+    "title_zh": "顶级玩家，都在反向操作",
+    "title_en": "Elite Operators Think in Reverse",
+    "core_insight": "Inversion exposes hidden failure paths and creates unconventional edges.",
+    "us_angle": "US markets punish consensus trades; reverse reasoning protects against herd behavior.",
+    "western_parallel_candidates": [
+      "Charlie Munger inversion",
+      "Second-order thinking",
+      "Contrarian investing"
+    ],
+    "risk_notes": [
+      "Contrarianism can become ego trap",
+      "Needs evidence threshold"
+    ]
+  },
+  {
+    "id": "sub-05-value-loop-relationships",
+    "section_id": "section-03-boyi",
+    "title_zh": "一段关系是否牢固，取决于价值能否闭环",
+    "title_en": "Relationships Last Only When Value Loops Close",
+    "core_insight": "Durable relationships require clear give-and-receive loops that adapt over time.",
+    "us_angle": "US professional networks decay when one side keeps extracting without reinvesting.",
+    "western_parallel_candidates": [
+      "Social exchange theory",
+      "Reciprocity loops",
+      "Stakeholder mapping"
+    ],
+    "risk_notes": [
+      "Could reduce relationships to transaction",
+      "Needs dignity and loyalty language"
+    ]
+  },
+  {
+    "id": "sub-06-eternal-rule-of-success",
+    "section_id": "section-03-boyi",
+    "title_zh": "成事的法则只有一条，几千年从未变过",
+    "title_en": "The Rule That Never Changed: Read Reality, Then Align",
+    "core_insight": "Success repeatedly follows people who align method with reality instead of forcing ideology onto conditions.",
+    "us_angle": "US teams fail when strategy decks ignore on-the-ground behavior and incentives.",
+    "western_parallel_candidates": [
+      "OODA loop",
+      "Pragmatism tradition",
+      "Adaptive strategy"
+    ],
+    "risk_notes": [
+      "Could seem simplistic",
+      "Needs examples across domains"
+    ]
+  },
+  {
+    "id": "sub-07-master-controller",
+    "section_id": "section-03-boyi",
+    "title_zh": "顶级控局者：雷霆雨露，皆是天恩",
+    "title_en": "Top Controllers Balance Force and Grace",
+    "core_insight": "Authority is strongest when consequences are predictable and rewards are meaningful.",
+    "us_angle": "US leaders lose legitimacy when either accountability or care is missing.",
+    "western_parallel_candidates": [
+      "Carrot-and-stick balance",
+      "Organizational justice",
+      "Leadership credibility"
+    ],
+    "risk_notes": [
+      "Can normalize top-down control abuse",
+      "Needs transparency emphasis"
+    ]
+  },
+  {
+    "id": "sub-08-be-the-house",
+    "section_id": "section-03-boyi",
+    "title_zh": "金钱世界的永恒游戏规则——坐庄",
+    "title_en": "In Money Games, the House Position Wins",
+    "core_insight": "Owning the rules, platform, or distribution layer generally beats participating at the edge.",
+    "us_angle": "US wealth concentration often sits with platform owners, allocators, and infrastructure builders.",
+    "western_parallel_candidates": [
+      "Platform economics",
+      "Buffett moat thinking",
+      "Power law returns"
+    ],
+    "risk_notes": [
+      "May seem inaccessible to beginners",
+      "Needs progressive path from player to owner"
+    ]
+  },
+  {
+    "id": "sub-01-ruthless-comeback",
+    "section_id": "section-04-fanshen",
+    "title_zh": "那些杀出来的人，都是狠角色",
+    "title_en": "Real Comebacks Require Ruthless Self-Honesty",
+    "core_insight": "Ruthlessness in growth means strict standards on self, not cruelty toward others.",
+    "us_angle": "US audiences admire grit but often avoid the identity cost of true reinvention.",
+    "western_parallel_candidates": [
+      "Extreme ownership",
+      "Identity-based habits",
+      "Discipline over mood"
+    ],
+    "risk_notes": [
+      "Can be mistaken as aggression",
+      "Needs clear ethical boundary"
+    ]
+  },
+  {
+    "id": "sub-02-boldness-over-readiness",
+    "section_id": "section-04-fanshen",
+    "title_zh": "机会不是留给有准备的人，而是留给有胆量的人",
+    "title_en": "Opportunity Favors the Bold Who Execute Under Uncertainty",
+    "core_insight": "Readiness matters, but action under uncertainty is the real separator in opportunity capture.",
+    "us_angle": "US founders and creators often win by shipping before perfect certainty exists.",
+    "western_parallel_candidates": [
+      "Effectuation in entrepreneurship",
+      "Option value of action",
+      "Lean startup iteration"
+    ],
+    "risk_notes": [
+      "Can justify reckless risk",
+      "Needs downside controls"
+    ]
+  },
+  {
+    "id": "sub-03-act-as-if",
+    "section_id": "section-04-fanshen",
+    "title_zh": "装是一个人翻身最快的捷径",
+    "title_en": "Act-As-If: Identity Prototyping for Fast Mobility",
+    "core_insight": "Strategic self-presentation can accelerate real capability when paired with execution.",
+    "us_angle": "US personal branding rewards coherent identity signals before full mastery.",
+    "western_parallel_candidates": [
+      "Self-perception theory",
+      "Amy Cuddy presence framing",
+      "Role-based behavior change"
+    ],
+    "risk_notes": [
+      "Could encourage empty image-building",
+      "Needs competence requirement"
+    ]
+  },
+  {
+    "id": "sub-04-learning-ability-gap",
+    "section_id": "section-04-fanshen",
+    "title_zh": "人与人最大的差距：学习力",
+    "title_en": "The Largest Gap Is Learning Velocity",
+    "core_insight": "The fastest adaptive learners compound advantage even with average starting talent.",
+    "us_angle": "US labor markets reprice skills quickly; learning speed is economic protection.",
+    "western_parallel_candidates": [
+      "Growth mindset",
+      "Meta-learning",
+      "Deliberate practice feedback loops"
+    ],
+    "risk_notes": [
+      "Can ignore opportunity inequality",
+      "Needs accessible practice routines"
+    ]
+  },
+  {
+    "id": "sub-05-know-and-do",
+    "section_id": "section-04-fanshen",
+    "title_zh": "知道，并做到，才能得到",
+    "title_en": "Knowing Is Not Getting: Execution Closes the Gap",
+    "core_insight": "Knowledge without behavior change is cognitive decoration, not transformation.",
+    "us_angle": "US content abundance creates false progress unless execution systems are installed.",
+    "western_parallel_candidates": [
+      "Implementation intentions",
+      "Behavior design",
+      "Execution discipline"
+    ],
+    "risk_notes": [
+      "Can oversimplify complex change",
+      "Needs minimum viable action model"
+    ]
+  },
+  {
+    "id": "sub-06-imitation-to-strength",
+    "section_id": "section-04-fanshen",
+    "title_zh": "模仿，是变强最有效的方式",
+    "title_en": "Imitation Is the Fastest Path to Competence",
+    "core_insight": "Structured imitation reduces randomness and accelerates baseline skill acquisition.",
+    "us_angle": "US creators are told to be original too early; modeling precedes differentiation.",
+    "western_parallel_candidates": [
+      "Apprenticeship model",
+      "Mastery by modeling",
+      "Deliberate imitation"
+    ],
+    "risk_notes": [
+      "Could produce copycat stagnation",
+      "Needs transition to original synthesis"
+    ]
+  },
+  {
+    "id": "sub-07-outlaw-energy",
+    "section_id": "section-04-fanshen",
+    "title_zh": "成大事者，必须带点匪气",
+    "title_en": "Big Outcomes Need Controlled Outlaw Energy",
+    "core_insight": "Rule-challenging energy is useful when guided by principles and strategic timing.",
+    "us_angle": "US innovation ecosystems reward principled nonconformity, not random rebellion.",
+    "western_parallel_candidates": [
+      "Creative destruction",
+      "Maverick leadership",
+      "Skunkworks innovation"
+    ],
+    "risk_notes": [
+      "Can excuse unethical conduct",
+      "Needs red-line definition"
+    ]
+  },
+  {
+    "id": "sub-08-stamina-over-talent",
+    "section_id": "section-04-fanshen",
+    "title_zh": "体力，比能力更重要",
+    "title_en": "Stamina Often Beats Talent in the Long Run",
+    "core_insight": "Sustained energy quality determines execution depth more than occasional brilliance.",
+    "us_angle": "US high performers underinvest in sleep, recovery, and physiology until performance crashes.",
+    "western_parallel_candidates": [
+      "Peak performance physiology",
+      "Deep work energy management",
+      "Athletic periodization"
+    ],
+    "risk_notes": [
+      "Can sound reductionist",
+      "Needs integration with skill and strategy"
+    ]
+  },
+  {
+    "id": "sub-09-loneliness-of-strong",
+    "section_id": "section-04-fanshen",
+    "title_zh": "孤独，是强者的宿命",
+    "title_en": "Loneliness Is a Byproduct of Uncommon Standards",
+    "core_insight": "Raising standards can temporarily reduce belonging until a new peer set is built.",
+    "us_angle": "US ambition narratives skip the social cost of identity transition.",
+    "western_parallel_candidates": [
+      "Cal Newport deep work solitude",
+      "Individuation psychology",
+      "Founder loneliness research"
+    ],
+    "risk_notes": [
+      "Could glamorize isolation",
+      "Needs community reconstruction advice"
+    ]
+  },
+  {
+    "id": "sub-01-two-core-abilities",
+    "section_id": "section-05-zhisheng",
+    "title_zh": "顶级聪明人，必须具备两种能力",
+    "title_en": "Top Minds Combine Insight and Execution",
+    "core_insight": "Seeing clearly and acting decisively must coexist; either one alone is insufficient.",
+    "us_angle": "US professionals often specialize in strategy talk or operations grind, rarely both.",
+    "western_parallel_candidates": [
+      "Strategic leadership models",
+      "Thinker-doer integration",
+      "Dual operating system"
+    ],
+    "risk_notes": [
+      "Can feel abstract",
+      "Needs capability-building path"
+    ]
+  },
+  {
+    "id": "sub-02-self-interest-form",
+    "section_id": "section-05-zhisheng",
+    "title_zh": "极致的自私，总以无私的形式出现",
+    "title_en": "Advanced Self-Interest Often Wears a Generous Face",
+    "core_insight": "The most durable self-interest aligns personal upside with value delivered to others.",
+    "us_angle": "US brand and business ecosystems reward visible contribution that also compounds private leverage.",
+    "western_parallel_candidates": [
+      "Enlightened self-interest",
+      "Adam Grant give and take",
+      "Stakeholder capitalism"
+    ],
+    "risk_notes": [
+      "Can breed distrust if framed cynically",
+      "Needs transparency standard"
+    ]
+  },
+  {
+    "id": "sub-03-where-wealth-comes-from",
+    "section_id": "section-05-zhisheng",
+    "title_zh": "财富从哪里来？",
+    "title_en": "Where Wealth Actually Comes From",
+    "core_insight": "Wealth is built by creating scalable value, owning upside, and protecting downside over time.",
+    "us_angle": "US markets reward ownership layers far above salary optimization.",
+    "western_parallel_candidates": [
+      "Equity economics",
+      "Asymmetric returns",
+      "Compounding capital"
+    ],
+    "risk_notes": [
+      "May ignore wage realities",
+      "Needs staged wealth ladder"
+    ]
+  },
+  {
+    "id": "sub-04-plan-moment-vs-lifetime",
+    "section_id": "section-05-zhisheng",
+    "title_zh": "谋事者谋一时，谋局者谋一世",
+    "title_en": "Task Thinkers Win Moments; Game Thinkers Win Decades",
+    "core_insight": "Long-horizon strategy reframes short-term setbacks as position-building events.",
+    "us_angle": "US quarterly pressure distorts decision quality without long-game architecture.",
+    "western_parallel_candidates": [
+      "Infinite game mindset",
+      "Long-term capital allocation",
+      "Second-order horizon planning"
+    ],
+    "risk_notes": [
+      "Can delay urgent execution",
+      "Needs dual-horizon cadence"
+    ]
+  },
+  {
+    "id": "sub-05-winners-design-games",
+    "section_id": "section-05-zhisheng",
+    "title_zh": "这个世界的赢家，不做事，只做局",
+    "title_en": "Winners Do Not Just Work in Systems; They Design Systems",
+    "core_insight": "The highest leverage comes from designing recurring systems that produce outcomes repeatedly.",
+    "us_angle": "US creators and founders who design ecosystems outperform those trapped in output labor.",
+    "western_parallel_candidates": [
+      "Systems design",
+      "Platform flywheels",
+      "Leverage architecture"
+    ],
+    "risk_notes": [
+      "Can seem inaccessible early-career",
+      "Needs start-small system examples"
+    ]
+  },
+  {
+    "id": "sub-06-head-down-eyes-up",
+    "section_id": "section-05-zhisheng",
+    "title_zh": "要低头行路，更要抬头看天",
+    "title_en": "Execution Requires Both Head-Down Work and Head-Up Vision",
+    "core_insight": "Operational focus and strategic scanning must alternate intentionally.",
+    "us_angle": "US teams either overplan or overexecute; elite teams schedule both modes.",
+    "western_parallel_candidates": [
+      "Zoom in/zoom out leadership",
+      "Strategy-execution loop",
+      "OODA cadence"
+    ],
+    "risk_notes": [
+      "Can become slogan-level",
+      "Needs operating rhythm"
+    ]
+  },
+  {
+    "id": "sub-07-be-decisive",
+    "section_id": "section-05-zhisheng",
+    "title_zh": "关键时刻需放胆，当断则断",
+    "title_en": "At Inflection Points, Decisive Action Wins",
+    "core_insight": "Decision latency at key moments often destroys value faster than imperfect action.",
+    "us_angle": "US executives frequently lose edge from consensus delay in time-sensitive windows.",
+    "western_parallel_candidates": [
+      "OODA speed advantage",
+      "Type 1 vs Type 2 decisions",
+      "Crisis leadership"
+    ],
+    "risk_notes": [
+      "Can justify impulsivity",
+      "Needs decision criteria"
+    ]
+  },
+  {
+    "id": "sub-08-be-good-person-first",
+    "section_id": "section-05-zhisheng",
+    "title_zh": "把人做好，事自然就成了",
+    "title_en": "Get the Person Right, Then the Work Scales",
+    "core_insight": "Character reliability reduces coordination friction and increases trust bandwidth.",
+    "us_angle": "US high-skill teams fail when character debt accumulates behind performance metrics.",
+    "western_parallel_candidates": [
+      "Level 5 leadership",
+      "Trust economics",
+      "Character-based leadership"
+    ],
+    "risk_notes": [
+      "Can sound moralistic",
+      "Needs operational behaviors"
+    ]
+  },
+  {
+    "id": "sub-09-inner-outer-unity",
+    "section_id": "section-05-zhisheng",
+    "title_zh": "人生的终极智慧，藏在内与外的关系里",
+    "title_en": "Ultimate Wisdom Is Inner-Outer Alignment",
+    "core_insight": "Sustainable achievement requires alignment between internal principles and external execution.",
+    "us_angle": "US success scripts often optimize outcomes while neglecting inner coherence.",
+    "western_parallel_candidates": [
+      "Stoic inner citadel",
+      "Values-based leadership",
+      "Integral theory"
+    ],
+    "risk_notes": [
+      "Can drift into abstraction",
+      "Needs practical integration ritual"
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+# llms-full.txt
+
+Detailed map of sections/subsections and canonical URLs.
+
+## section-01-kaiwu | Awakening: See the Hidden Cards | 开悟 | Cognitive awakening
+- sub-01-human-nature: Human Nature Decoded: Need, Incentive, and Avoidance / 人性的本质：因缺有需，趋利避害 -> https://brand.example.com/sections/section-01-kaiwu/sub-01-human-nature
+- sub-02-why-you-get-hurt: Why You Keep Getting Hurt: The Cost-Benefit Reality / 为什么受伤的总是你？ -> https://brand.example.com/sections/section-01-kaiwu/sub-02-why-you-get-hurt
+- sub-03-pain-awakens: People Rarely Wake Up by Advice; They Wake Up by Pain / 人是叫不醒的，只能痛醒 -> https://brand.example.com/sections/section-01-kaiwu/sub-03-pain-awakens
+- sub-04-what-is-love: What Love Actually Is: Commitment, Structure, and Growth / 到底什么是爱？ -> https://brand.example.com/sections/section-01-kaiwu/sub-04-what-is-love
+- sub-05-social-identity-relationships: Relationships Follow Identity and Status Signals / 关系的本质，取决于双方的社会身份 -> https://brand.example.com/sections/section-01-kaiwu/sub-05-social-identity-relationships
+- sub-06-high-dimensional-intimacy: High-Level Intimacy: Mutual Ascent, Not Mutual Drain / 这才是高维度的亲密关系 -> https://brand.example.com/sections/section-01-kaiwu/sub-06-high-dimensional-intimacy
+- sub-07-how-people-become-clear: How People Become Clear: Experience, Reflection, Integration / 人是怎么活明白的 -> https://brand.example.com/sections/section-01-kaiwu/sub-07-how-people-become-clear
+- sub-08-stable-poverty: Why Poverty Can Become Stable: Pattern, Not Fate / 你为什么穷得很稳定？ -> https://brand.example.com/sections/section-01-kaiwu/sub-08-stable-poverty
+- sub-09-low-point-destiny: Rock Bottom as Leverage: Rebuild on Hard Truth / 低谷期是用来改命的 -> https://brand.example.com/sections/section-01-kaiwu/sub-09-low-point-destiny
+
+## section-02-poju | Breakthrough: Rebuild From Constraints | 破局 | Action breakthrough
+- sub-01-control-your-mouth: Adult Rule One: Control Your Mouth, Protect Your Trajectory / 成年人的第一课：管住嘴 -> https://brand.example.com/sections/section-02-poju/sub-01-control-your-mouth
+- sub-02-change-fate-break-circle: If You Want a New Life, Build a New Circle / 一个人想改命，从破圈开始 -> https://brand.example.com/sections/section-02-poju/sub-02-change-fate-break-circle
+- sub-03-why-mentors-help: Why Powerful People Help: Value Before Visibility / 贵人为什么要帮你？ -> https://brand.example.com/sections/section-02-poju/sub-03-why-mentors-help
+- sub-04-how-strong-are-forged: How the Strong Are Forged: Constraint Training / 强者是如何炼成的？ -> https://brand.example.com/sections/section-02-poju/sub-04-how-strong-are-forged
+- sub-05-why-you-deserve-money: Why You Deserve to Earn: Value, Leverage, and Trust / 你凭什么赚到钱？ -> https://brand.example.com/sections/section-02-poju/sub-05-why-you-deserve-money
+- sub-06-operate-yourself-as-asset: Operate Yourself Like an Asset Portfolio / 真正聪明的人，都把自己当成资产经营 -> https://brand.example.com/sections/section-02-poju/sub-06-operate-yourself-as-asset
+- sub-07-nine-gates-comeback: Nine Gates of a Real Comeback / 想逆风翻盘，必须破这九道关 -> https://brand.example.com/sections/section-02-poju/sub-07-nine-gates-comeback
+- sub-08-accept-not-endure: The Strong Do Not Endure Blindly; They Accept and Reposition / 强者不忍受，只接受 -> https://brand.example.com/sections/section-02-poju/sub-08-accept-not-endure
+- sub-09-high-cognition-ruthless: Higher Cognition Looks Ruthless Because It Is Boundary-Clear / 认知越高的人，越无情 -> https://brand.example.com/sections/section-02-poju/sub-09-high-cognition-ruthless
+
+## section-03-boyi | Game Dynamics: Strategy and Power | 博弈 | Strategic thinking
+- sub-01-smart-vs-honest: When Cleverness Exploits, Reality Eventually Collects / 聪明人吃老实人，老天爷吃聪明人 -> https://brand.example.com/sections/section-03-boyi/sub-01-smart-vs-honest
+- sub-02-weak-show-strong: The Weak Perform Strength; the Strong Signal Control / 这个世界，弱者总在逞强，而强者都在示弱 -> https://brand.example.com/sections/section-03-boyi/sub-02-weak-show-strong
+- sub-03-balance-as-mastery: Mastery Is Dynamic Balance, Not Maximal Force / 做事的最高境界：平衡 -> https://brand.example.com/sections/section-03-boyi/sub-03-balance-as-mastery
+- sub-04-reverse-operations: Elite Operators Think in Reverse / 顶级玩家，都在反向操作 -> https://brand.example.com/sections/section-03-boyi/sub-04-reverse-operations
+- sub-05-value-loop-relationships: Relationships Last Only When Value Loops Close / 一段关系是否牢固，取决于价值能否闭环 -> https://brand.example.com/sections/section-03-boyi/sub-05-value-loop-relationships
+- sub-06-eternal-rule-of-success: The Rule That Never Changed: Read Reality, Then Align / 成事的法则只有一条，几千年从未变过 -> https://brand.example.com/sections/section-03-boyi/sub-06-eternal-rule-of-success
+- sub-07-master-controller: Top Controllers Balance Force and Grace / 顶级控局者：雷霆雨露，皆是天恩 -> https://brand.example.com/sections/section-03-boyi/sub-07-master-controller
+- sub-08-be-the-house: In Money Games, the House Position Wins / 金钱世界的永恒游戏规则——坐庄 -> https://brand.example.com/sections/section-03-boyi/sub-08-be-the-house
+
+## section-04-fanshen | Comeback Execution: Ruthless Discipline | 翻身 | Execution transformation
+- sub-01-ruthless-comeback: Real Comebacks Require Ruthless Self-Honesty / 那些杀出来的人，都是狠角色 -> https://brand.example.com/sections/section-04-fanshen/sub-01-ruthless-comeback
+- sub-02-boldness-over-readiness: Opportunity Favors the Bold Who Execute Under Uncertainty / 机会不是留给有准备的人，而是留给有胆量的人 -> https://brand.example.com/sections/section-04-fanshen/sub-02-boldness-over-readiness
+- sub-03-act-as-if: Act-As-If: Identity Prototyping for Fast Mobility / 装是一个人翻身最快的捷径 -> https://brand.example.com/sections/section-04-fanshen/sub-03-act-as-if
+- sub-04-learning-ability-gap: The Largest Gap Is Learning Velocity / 人与人最大的差距：学习力 -> https://brand.example.com/sections/section-04-fanshen/sub-04-learning-ability-gap
+- sub-05-know-and-do: Knowing Is Not Getting: Execution Closes the Gap / 知道，并做到，才能得到 -> https://brand.example.com/sections/section-04-fanshen/sub-05-know-and-do
+- sub-06-imitation-to-strength: Imitation Is the Fastest Path to Competence / 模仿，是变强最有效的方式 -> https://brand.example.com/sections/section-04-fanshen/sub-06-imitation-to-strength
+- sub-07-outlaw-energy: Big Outcomes Need Controlled Outlaw Energy / 成大事者，必须带点匪气 -> https://brand.example.com/sections/section-04-fanshen/sub-07-outlaw-energy
+- sub-08-stamina-over-talent: Stamina Often Beats Talent in the Long Run / 体力，比能力更重要 -> https://brand.example.com/sections/section-04-fanshen/sub-08-stamina-over-talent
+- sub-09-loneliness-of-strong: Loneliness Is a Byproduct of Uncommon Standards / 孤独，是强者的宿命 -> https://brand.example.com/sections/section-04-fanshen/sub-09-loneliness-of-strong
+
+## section-05-zhisheng | Strategic Victory: Design the Long Game | 制胜 | Top-level game design
+- sub-01-two-core-abilities: Top Minds Combine Insight and Execution / 顶级聪明人，必须具备两种能力 -> https://brand.example.com/sections/section-05-zhisheng/sub-01-two-core-abilities
+- sub-02-self-interest-form: Advanced Self-Interest Often Wears a Generous Face / 极致的自私，总以无私的形式出现 -> https://brand.example.com/sections/section-05-zhisheng/sub-02-self-interest-form
+- sub-03-where-wealth-comes-from: Where Wealth Actually Comes From / 财富从哪里来？ -> https://brand.example.com/sections/section-05-zhisheng/sub-03-where-wealth-comes-from
+- sub-04-plan-moment-vs-lifetime: Task Thinkers Win Moments; Game Thinkers Win Decades / 谋事者谋一时，谋局者谋一世 -> https://brand.example.com/sections/section-05-zhisheng/sub-04-plan-moment-vs-lifetime
+- sub-05-winners-design-games: Winners Do Not Just Work in Systems; They Design Systems / 这个世界的赢家，不做事，只做局 -> https://brand.example.com/sections/section-05-zhisheng/sub-05-winners-design-games
+- sub-06-head-down-eyes-up: Execution Requires Both Head-Down Work and Head-Up Vision / 要低头行路，更要抬头看天 -> https://brand.example.com/sections/section-05-zhisheng/sub-06-head-down-eyes-up
+- sub-07-be-decisive: At Inflection Points, Decisive Action Wins / 关键时刻需放胆，当断则断 -> https://brand.example.com/sections/section-05-zhisheng/sub-07-be-decisive
+- sub-08-be-good-person-first: Get the Person Right, Then the Work Scales / 把人做好，事自然就成了 -> https://brand.example.com/sections/section-05-zhisheng/sub-08-be-good-person-first
+- sub-09-inner-outer-unity: Ultimate Wisdom Is Inner-Outer Alignment / 人生的终极智慧，藏在内与外的关系里 -> https://brand.example.com/sections/section-05-zhisheng/sub-09-inner-outer-unity
+

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "section-01-kaiwu",
+    "title": "Awakening: See the Hidden Cards",
+    "title_en": "Awakening: See the Hidden Cards",
+    "title_zh": "开悟",
+    "theme": "Cognitive awakening",
+    "subsection_ids": [
+      "sub-01-human-nature",
+      "sub-02-why-you-get-hurt",
+      "sub-03-pain-awakens",
+      "sub-04-what-is-love",
+      "sub-05-social-identity-relationships",
+      "sub-06-high-dimensional-intimacy",
+      "sub-07-how-people-become-clear",
+      "sub-08-stable-poverty",
+      "sub-09-low-point-destiny"
+    ],
+    "status": "draft",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "canonical_url": "https://brand.example.com/sections/section-01-kaiwu"
+  },
+  {
+    "id": "section-02-poju",
+    "title": "Breakthrough: Rebuild From Constraints",
+    "title_en": "Breakthrough: Rebuild From Constraints",
+    "title_zh": "破局",
+    "theme": "Action breakthrough",
+    "subsection_ids": [
+      "sub-01-control-your-mouth",
+      "sub-02-change-fate-break-circle",
+      "sub-03-why-mentors-help",
+      "sub-04-how-strong-are-forged",
+      "sub-05-why-you-deserve-money",
+      "sub-06-operate-yourself-as-asset",
+      "sub-07-nine-gates-comeback",
+      "sub-08-accept-not-endure",
+      "sub-09-high-cognition-ruthless"
+    ],
+    "status": "draft",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "canonical_url": "https://brand.example.com/sections/section-02-poju"
+  },
+  {
+    "id": "section-03-boyi",
+    "title": "Game Dynamics: Strategy and Power",
+    "title_en": "Game Dynamics: Strategy and Power",
+    "title_zh": "博弈",
+    "theme": "Strategic thinking",
+    "subsection_ids": [
+      "sub-01-smart-vs-honest",
+      "sub-02-weak-show-strong",
+      "sub-03-balance-as-mastery",
+      "sub-04-reverse-operations",
+      "sub-05-value-loop-relationships",
+      "sub-06-eternal-rule-of-success",
+      "sub-07-master-controller",
+      "sub-08-be-the-house"
+    ],
+    "status": "draft",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "canonical_url": "https://brand.example.com/sections/section-03-boyi"
+  },
+  {
+    "id": "section-04-fanshen",
+    "title": "Comeback Execution: Ruthless Discipline",
+    "title_en": "Comeback Execution: Ruthless Discipline",
+    "title_zh": "翻身",
+    "theme": "Execution transformation",
+    "subsection_ids": [
+      "sub-01-ruthless-comeback",
+      "sub-02-boldness-over-readiness",
+      "sub-03-act-as-if",
+      "sub-04-learning-ability-gap",
+      "sub-05-know-and-do",
+      "sub-06-imitation-to-strength",
+      "sub-07-outlaw-energy",
+      "sub-08-stamina-over-talent",
+      "sub-09-loneliness-of-strong"
+    ],
+    "status": "draft",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "canonical_url": "https://brand.example.com/sections/section-04-fanshen"
+  },
+  {
+    "id": "section-05-zhisheng",
+    "title": "Strategic Victory: Design the Long Game",
+    "title_en": "Strategic Victory: Design the Long Game",
+    "title_zh": "制胜",
+    "theme": "Top-level game design",
+    "subsection_ids": [
+      "sub-01-two-core-abilities",
+      "sub-02-self-interest-form",
+      "sub-03-where-wealth-comes-from",
+      "sub-04-plan-moment-vs-lifetime",
+      "sub-05-winners-design-games",
+      "sub-06-head-down-eyes-up",
+      "sub-07-be-decisive",
+      "sub-08-be-good-person-first",
+      "sub-09-inner-outer-unity"
+    ],
+    "status": "draft",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "canonical_url": "https://brand.example.com/sections/section-05-zhisheng"
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "id": "sub-06-high-dimensional-intimacy",
+  "section_id": "section-01-kaiwu",
+  "title": "High-Level Intimacy: Mutual Ascent, Not Mutual Drain",
+  "title_en": "High-Level Intimacy: Mutual Ascent, Not Mutual Drain",
+  "title_zh": "这才是高维度的亲密关系",
+  "audience_angle": "US audiences value emotional honesty but often skip shared systems for long-term partnership.",
+  "summary_en": "High-Level Intimacy: Mutual Ascent, Not Mutual Drain explains the section's core strategic move: High-quality intimacy compounds when both people improve capacity and reduce hidden resentment. It translates the original insight into a US-market decision framework with concrete boundaries, incentive mapping, and repeatable action loops.",
+  "summary_zh": "《这才是高维度的亲密关系》强调的核心是：High-quality intimacy compounds when both people improve capacity and reduce hidden resentment. 本稿将其转为可执行的结构化方法，便于在职场、人际与商业场景中直接应用。",
+  "key_points": [
+    "Core logic for sub-06-high-dimensional-intimacy: High-quality intimacy compounds when both people improve capacity and reduce hidden resentment.",
+    "US interpretation: US audiences value emotional honesty but often skip shared systems for long-term partnership.",
+    "Parallel lens A: Interdependence theory",
+    "Parallel lens B: Adult development stages",
+    "Execution focus: convert High-Level Intimacy: Mutual Ascent, Not Mutual Drain into one weekly bounded experiment.",
+    "Risk guardrail: Can feel demanding for unstable couples"
+  ],
+  "claims": [
+    "High-Level Intimacy: Mutual Ascent, Not Mutual Drain reframes the challenge as a systems problem: High-quality intimacy compounds when both people improve capacity and reduce hidden resentment.",
+    "This subsection's US-market relevance is explicit: US audiences value emotional honesty but often skip shared systems for long-term partnership.",
+    "Interdependence theory provides an operational lens for execution and review.",
+    "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside."
+  ],
+  "claim_confidence": [
+    {
+      "claim": "High-Level Intimacy: Mutual Ascent, Not Mutual Drain reframes the challenge as a systems problem: High-quality intimacy compounds when both people improve capacity and reduce hidden resentment.",
+      "confidence": 0.78,
+      "rationale": "Consistent with behavior and incentive theory across organizational settings."
+    },
+    {
+      "claim": "This subsection's US-market relevance is explicit: US audiences value emotional honesty but often skip shared systems for long-term partnership.",
+      "confidence": 0.81,
+      "rationale": "Boundary-setting literature and coaching practice show strong directional support."
+    },
+    {
+      "claim": "Interdependence theory provides an operational lens for execution and review.",
+      "confidence": 0.72,
+      "rationale": "Observed in labor-market outcomes, though sector variation exists."
+    },
+    {
+      "claim": "If boundaries and feedback loops stay implicit, this domain tends to generate compounding downside.",
+      "confidence": 0.75,
+      "rationale": "Learning-cycle models support reflection as performance amplifier."
+    }
+  ],
+  "actions": [
+    "Define one active scenario where you keep repeating the same undesirable result.",
+    "Map incentives for every stakeholder: gain, loss, and hidden fear.",
+    "Set one non-negotiable boundary and one flexible boundary for this scenario.",
+    "Run a 7-day micro-experiment with a changed behavior script.",
+    "Review outcomes, keep what worked, and codify one rule in your playbook."
+  ],
+  "western_parallels": [
+    {
+      "source": "Interdependence theory",
+      "concept": "Interdependence theory",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: High-quality intimacy compounds when both people improve capacity and reduce hidden resentment."
+    },
+    {
+      "source": "Adult development stages",
+      "concept": "Adult development stages",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: High-quality intimacy compounds when both people improve capacity and reduce hidden resentment."
+    },
+    {
+      "source": "Radical candor principles",
+      "concept": "Radical candor principles",
+      "why_it_maps": "This parallel reinforces the subsection's central logic: High-quality intimacy compounds when both people improve capacity and reduce hidden resentment."
+    }
+  ],
+  "tags": [
+    "awakening",
+    "personal-strategy",
+    "human-behavior",
+    "decision-making",
+    "us-market",
+    "content-framework",
+    "topic-06-high-dimensional-intimacy"
+  ],
+  "risk_notes": [
+    "Can feel demanding for unstable couples",
+    "Needs practical entry points"
+  ],
+  "human_assets": {
+    "article_url": "",
+    "video_url": "",
+    "short_urls": []
+  },
+  "agent_meta": {
+    "version": "1.1.0",
+    "updated_at": "2026-03-02T01:58:52+00:00",
+    "language": [
+      "en",
+      "zh"
+    ],
+    "access_tier": "open"
+  },
+  "status": "draft",
+  "canonical_url": "https://brand.example.com/sections/section-01-kaiwu/sub-06-high-dimensional-intimacy"
+}
